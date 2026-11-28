@@ -1,0 +1,8 @@
+# CPU download, sampling, BM25 and analysis use the Python standard library.
+# GPU path must be verified in your Colab/JupyterHub session before held-out work.
+torch>=2.4
+transformers>=4.45,<5
+accelerate>=0.34,<2
+bitsandbytes>=0.45,<1
+huggingface-hub>=0.26,<1
+safetensors>=0.4

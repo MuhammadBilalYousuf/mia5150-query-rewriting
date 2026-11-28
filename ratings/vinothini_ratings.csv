@@ -1,0 +1,301 @@
+question_id,ratings_id,correctness_0_1_2,faithfulness_0_1,notes
+q0034,r0000,2,1,Correct
+q0026,r0001,2,1,Correct
+q0031,r0002,2,1,Correct
+q0007,r0003,0,1,"Gold evidence says getting lifetime record , reference says contact DMV Call Center"
+q0027,r0004,0,1,"Evidence says about current beneficiaries or  contacting bank , ref says contact social rep"
+q0031,r0005,2,1,"Correct: Yes, can call for help"
+q0038,r0006,1,1,Evidence says NOT FOR FEDERAL PURPOSES as warning but not a definitive answer
+q0002,r0007,0,0,"Passage says copy is OK, ref and evidence says it must be original"
+q0014,r0008,2,1,Correct
+q0036,r0009,2,1,Correct
+q0020,r0010,0,1,Ref says  'Read this information’ . Uninformative. 
+q0011,r0011,0,1,Ref answer and gold evidence are from irrelevant passage. But supplied passage is correct
+q0012,r0012,1,1,"Passage says REPAYE consequence only, ref and evidence about interest captilization"
+q0048,r0013,0,0,"Claims SS card , unsupported"
+q0010,r0014,2,1,Correct
+q0047,r0015,0,1,Passage gives  borrower defense hotline; reference and evidence says line/chat
+q0018,r0016,1,1,"Passage Focuses on eligibility/applying, ref says ways to use benefits"
+q0043,r0017,2,1,Correct
+q0043,r0018,0,1,Passage says no information faithfully. Ref and golden answers is incorrect without passage.
+q0004,r0019,2,1,Correct
+q0001,r0020,1,1,Says apply for VR&E but omits eBenefits
+q0048,r0021,1,0,not in passages
+q0047,r0022,0,0,"not in passages, incorrect responses"
+q0037,r0023,2,1,Correct
+q0037,r0024,2,1,Correct
+q0030,r0025,0,1,passages lack the info
+q0048,r0026,0,0,"not in passages, incorrect responses"
+q0038,r0027,2,1,Correct
+q0049,r0028,2,1,Correct
+q0022,r0029,0,0,"not in passages, incorrect responses"
+q0021,r0030,0,1,passages lack the info
+q0010,r0031,0,1,passages lack the info
+q0042,r0032,1,1,Partial/incomplete
+q0048,r0033,0,1,Non-answer
+q0001,r0034,1,1,Partial/incomplete
+q0044,r0035,0,0,"not in passages, incorrect responses"
+q0042,r0036,2,1,Correct
+q0029,r0037,2,1,Correct
+q0021,r0038,0,0,"not in passages, incorrect responses"
+q0015,r0039,1,1,Partial repose only
+q0004,r0040,0,1,passages lack the info
+q0032,r0041,1,1,Partial/incomplete
+q0028,r0042,2,1,Correct
+q0033,r0043,1,0,not in passages
+q0042,r0044,1,0,not in passages
+q0020,r0045,0,1,Does not answer
+q0023,r0046,0,1,passages lack the info
+q0004,r0047,2,1,Correct
+q0026,r0048,0,0,"not in passages, incorrect responses"
+q0015,r0049,2,1,Correct
+q0010,r0050,2,1,Correct
+q0005,r0051,0,1,passages lack the info
+q0040,r0052,0,0,"not in passages, incorrect responses"
+q0009,r0053,1,1,Partial/incomplete
+q0047,r0054,0,0,"not in passages, incorrect responses"
+q0026,r0055,2,1,Correct
+q0016,r0056,1,1,Partial/incomplete
+q0005,r0057,0,1,passages lack the info
+q0012,r0058,2,1,Correct
+q0022,r0059,0,1,Does not answer
+q0006,r0060,0,0,"not in passages, incorrect responses"
+q0045,r0061,2,1,Correct
+q0044,r0062,1,1,Partial/incomplete
+q0014,r0063,2,1,Correct
+q0000,r0064,2,1,Correct
+q0037,r0065,2,1,Correct
+q0039,r0066,0,1,passages lack the info
+q0003,r0067,2,1,Correct
+q0022,r0068,0,1,Does not answer
+q0040,r0069,0,1,Response does not match
+q0005,r0070,0,1,passages lack the info
+q0000,r0071,2,1,Correct
+q0000,r0072,2,0,Conclusion right but inferred from irrelevant passage
+q0039,r0073,0,1,Does not answer
+q0019,r0074,1,0,not in passages
+q0049,r0075,2,1,Correct
+q0010,r0076,0,1,passages lack the info
+q0036,r0077,2,1,Correct
+q0033,r0078,1,0,not in passages
+q0002,r0079,0,0,"not in passages, incorrect responses"
+q0020,r0080,0,1,passages lack the info
+q0032,r0081,2,1,Correct
+q0038,r0082,1,1,Partial/incomplete
+q0024,r0083,0,1,Response does not match
+q0002,r0084,1,1,Partial/incomplete
+q0035,r0085,2,1,Correct
+q0009,r0086,1,1,Partial/incomplete
+q0045,r0087,2,1,Correct
+q0035,r0088,0,0,"not in passages, incorrect responses"
+q0008,r0089,0,1,Response does not match
+q0024,r0090,0,1,Response does not match
+q0041,r0091,2,1,Correct
+q0041,r0092,0,0,"not in passages, incorrect responses"
+q0035,r0093,0,0,"not in passages, incorrect responses"
+q0036,r0094,2,1,Correct
+q0030,r0095,0,1,passages lack the info
+q0046,r0096,2,0,Correct  but inferred from irrevant passage
+q0009,r0097,1,1,Partial/incomplete
+q0018,r0098,2,1,Correct
+q0046,r0099,2,1,Correct
+q0008,r0100,2,1,Correct
+q0026,r0101,0,0,"not in passages, incorrect responses"
+q0031,r0102,1,1,Partial/incomplete
+q0045,r0103,1,0,not in passages
+q0002,r0104,0,1,passages lack the info
+q0041,r0105,0,1,Non-answer
+q0032,r0106,2,1,Correct
+q0047,r0107,1,1,Partial/incomplete
+q0047,r0108,0,0,"not in passages, incorrect responses"
+q0012,r0109,2,1,Correct
+q0041,r0110,0,0,"not in passages, incorrect responses"
+q0008,r0111,1,0,not in passages
+q0029,r0112,1,1,Partial/incomplete
+q0015,r0113,1,1,Partial/incomplete
+q0003,r0114,2,1,Correct
+q0028,r0115,0,1,Does not answer
+q0006,r0116,0,1,Does not answer; passages irrelevant
+q0017,r0117,2,1,Correct
+q0017,r0118,2,1,Correct
+q0016,r0119,1,0,not in passages
+q0032,r0120,1,1,Partial/incomplete
+q0044,r0121,1,1,Partial/incomplete
+q0001,r0122,1,1,Partial/incomplete
+q0038,r0123,2,1,Correct
+q0021,r0124,0,0,"not in passages, incorrect responses"
+q0011,r0125,0,1,passages lack the info
+q0041,r0126,0,1,Non-answer
+q0027,r0127,1,0,not in passages
+q0017,r0128,0,1,passages lack the info
+q0049,r0129,0,1,Does not answer
+q0020,r0130,0,1,Response does not match
+q0027,r0131,0,0,"not in passages, incorrect responses"
+q0017,r0132,0,0,"not in passages, incorrect responses"
+q0001,r0133,1,0,not in passages
+q0017,r0134,0,1,Non-answer
+q0022,r0135,0,1,Does not answer
+q0015,r0136,1,1,Partial/incomplete
+q0040,r0137,0,1,Response does not match
+q0009,r0138,2,1,Correct
+q0010,r0139,2,1,Correct
+q0029,r0140,1,1,Partial/incomplete
+q0040,r0141,0,1,Response does not match
+q0023,r0142,0,1,Response does not match
+q0019,r0143,0,1,Response does not match
+q0001,r0144,0,0,"not in passages, incorrect responses"
+q0045,r0145,1,1,Partial/incomplete
+q0025,r0146,1,1,Partial/incomplete
+q0013,r0147,2,1,Correct
+q0031,r0148,2,0,Correct  but inferred from irrevant passage
+q0008,r0149,2,0,Correct  but inferred from irrevant passage
+q0033,r0150,1,0,not in passages
+q0018,r0151,2,1,Correct
+q0002,r0152,0,1,passages lack the info
+q0032,r0153,2,1,Correct
+q0034,r0154,0,0,"not in passages, incorrect responses"
+q0048,r0155,1,0,not in passages
+q0011,r0156,0,1,passages lack the info
+q0024,r0157,1,1,Partial/incomplete
+q0005,r0158,0,1,passages lack the info
+q0008,r0159,1,0,not in passages
+q0034,r0160,2,1,Correct
+q0029,r0161,2,1,Correct
+q0014,r0162,2,1,Correct
+q0023,r0163,0,1,Response does not match
+q0039,r0164,0,1,Does not answer
+q0018,r0165,1,1,Partial/incomplete
+q0018,r0166,2,1,Correct
+q0030,r0167,0,1,Response does not match
+q0024,r0168,0,1,Response does not match
+q0036,r0169,2,1,Correct
+q0038,r0170,1,1,Partial/incomplete
+q0033,r0171,0,0,"not in passages, incorrect responses"
+q0040,r0172,0,1,Response does not match
+q0011,r0173,0,1,passages lack the info
+q0043,r0174,2,1,Correct
+q0028,r0175,0,1,Does not answer
+q0013,r0176,0,1,passages lack the info
+q0030,r0177,0,1,Response does not match
+q0023,r0178,2,1,Correct
+q0036,r0179,2,1,Correct
+q0000,r0180,2,1,Correct
+q0025,r0181,2,1,Correct
+q0034,r0182,2,1,Correct
+q0017,r0183,0,1,passages lack the info
+q0028,r0184,0,1,Does not answer
+q0049,r0185,2,1,Correct
+q0007,r0186,1,1,Partial/incomplete
+q0015,r0187,2,1,Correct
+q0037,r0188,2,1,Correct
+q0005,r0189,0,1,passages lack the info
+q0046,r0190,2,0,Correct  but inferred from irrevant passage
+q0014,r0191,2,1,Correct
+q0039,r0192,1,1,Partial/incomplete
+q0037,r0193,2,1,Correct
+q0026,r0194,0,0,"not in passages, incorrect responses"
+q0009,r0195,0,1,Response does not match
+q0021,r0196,1,1,Partial/incomplete
+q0004,r0197,2,1,Correct
+q0011,r0198,0,1,passages lack the info
+q0003,r0199,2,1,Correct
+q0025,r0200,0,1,Does not answer
+q0003,r0201,2,1,Correct
+q0029,r0202,2,1,Correct
+q0030,r0203,0,1,Response does not match
+q0014,r0204,2,1,Correct
+q0000,r0205,1,0,not in passages
+q0000,r0206,2,1,Correct
+q0022,r0207,0,1,Does not answer
+q0008,r0208,0,1,passages lack the info
+q0012,r0209,0,1,passages lack the info
+q0034,r0210,2,1,Correct
+q0019,r0211,0,1,Does not answer
+q0035,r0212,2,1,Correct
+q0006,r0213,0,0,"not in passages, incorrect responses"
+q0029,r0214,1,1,Partial/incomplete
+q0033,r0215,0,0,"not in passages, incorrect responses"
+q0044,r0216,0,1,Does not answer
+q0007,r0217,0,0,"not in passages, incorrect responses"
+q0007,r0218,1,0,not in passages
+q0046,r0219,0,1,Does not answer
+q0043,r0220,2,1,Correct
+q0019,r0221,0,1,Does not answer
+q0044,r0222,0,1,Non-answer
+q0025,r0223,1,0,not in passages
+q0004,r0224,0,1,passages lack the info
+q0022,r0225,0,1,Does not answer
+q0031,r0226,0,1,Response does not match
+q0014,r0227,2,1,Correct
+q0025,r0228,1,0,not in passages
+q0013,r0229,2,1,Correct
+q0027,r0230,0,1,Response does not match
+q0016,r0231,1,0,not in passages
+q0040,r0232,0,1,Response does not match
+q0027,r0233,1,1,Partial/incomplete
+q0003,r0234,2,1,Correct
+q0020,r0235,0,1,Does not answer
+q0005,r0236,0,1,Response does not match
+q0016,r0237,0,1,Does not answer
+q0003,r0238,2,1,Correct
+q0047,r0239,1,0,not in passages
+q0034,r0240,0,1,passages lack the info
+q0013,r0241,0,1,passages lack the info
+q0002,r0242,0,0,"not in passages, incorrect responses"
+q0043,r0243,0,0,"not in passages, incorrect responses"
+q0042,r0244,0,1,Response does not match
+q0028,r0245,0,1,Response does not match
+q0011,r0246,0,1,passages lack the info
+q0019,r0247,0,1,passages lack the info
+q0020,r0248,0,1,Does not answer
+q0048,r0249,0,1,Response does not match
+q0026,r0250,2,1,Correct
+q0032,r0251,2,1,Correct
+q0013,r0252,0,1,passages lack the info
+q0006,r0253,2,0,Correct  but inferred from irrevant passage
+q0042,r0254,1,0,not in passages
+q0006,r0255,0,0,"not in passages, incorrect responses"
+q0023,r0256,1,0,not in passages
+q0031,r0257,2,0,Correct  but inferred from irrevant passage
+q0006,r0258,0,1,Response does not match
+q0021,r0259,0,1,passages lack the info
+q0001,r0260,0,1,Response does not match
+q0030,r0261,0,1,Does not answer
+q0007,r0262,0,0,"not in passages, incorrect responses"
+q0049,r0263,0,1,Does not answer
+q0042,r0264,2,1,Correct
+q0039,r0265,0,1,Does not answer
+q0049,r0266,2,1,Correct
+q0036,r0267,2,1,Correct
+q0037,r0268,2,1,Correct
+q0043,r0269,2,1,Correct
+q0038,r0270,2,1,Correct
+q0044,r0271,0,0,"not in passages, incorrect responses"
+q0018,r0272,2,1,Correct
+q0009,r0273,2,1,Correct
+q0024,r0274,2,1,Correct
+q0010,r0275,2,1,Correct
+q0024,r0276,0,1,Response does not match
+q0004,r0277,2,1,Correct
+q0035,r0278,2,1,Correct
+q0046,r0279,2,1,Correct
+q0012,r0280,0,0,"not in passages, incorrect responses"
+q0039,r0281,1,1,Partial/incomplete
+q0028,r0282,2,1,Correct
+q0019,r0283,1,1,Partial/incomplete
+q0013,r0284,0,1,passages lack the info
+q0021,r0285,2,1,Correct
+q0033,r0286,1,0,not in passages
+q0045,r0287,1,0,not in passages
+q0016,r0288,0,1,Response does not match
+q0046,r0289,0,0,"not in passages, incorrect responses"
+q0016,r0290,1,1,Partial/incomplete
+q0023,r0291,0,1,Does not answer
+q0025,r0292,0,0,"not in passages, incorrect responses"
+q0045,r0293,0,1,passages lack the info
+q0012,r0294,2,1,Correct
+q0015,r0295,2,1,Correct
+q0007,r0296,0,1,Response does not match
+q0035,r0297,2,1,Correct
+q0027,r0298,1,1,Partial/incomplete
+q0041,r0299,2,1,Correct

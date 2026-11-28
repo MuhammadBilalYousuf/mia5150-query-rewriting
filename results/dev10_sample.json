@@ -1,0 +1,3443 @@
+{
+  "split": "train",
+  "seed": 5150,
+  "n": 50,
+  "eligible_dialogues": 3431,
+  "solution_only": true,
+  "hashes": {
+    "document_json_sha256": "7205be05b7c260fd3c0eda4d98a4abddf7af66c364238f1be509aa139414012d",
+    "dialogue_json_sha256": "c9a6ef2e0be22306429e0affa51c2ca164b2808a89a999e7756700170ed15d96",
+    "archive_sha256": "f0c034c249663d7b3cb08b19cf2cc2c3d101372485be982621d4711931a1ce00"
+  },
+  "sampling_protocol": "sample eligible dialogues in dataset order; choose one eligible query per dialogue",
+  "answer_sampling_seed": 5151,
+  "human_sampling_seed": 5152,
+  "questions": [
+    {
+      "dialogue_id": "790200975d3f039c17d99e950fd1af11",
+      "turn_id": 9,
+      "question": "O.k. Well, in any case, just want to confirm something. If someone wants to sign up in Medicare, it doesn't need to be ready to retire yet, isn't?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Hello there. Can you please answer a few questions I have about Medicare premiums?"
+        },
+        {
+          "role": "assistant",
+          "content": "Of course. The law requires an adjustment to your monthly Medicare Part B medical insurance and Medicare prescription drug coverage premiums. This affects less than five percent of people with Medicare. Most people don't pay higher premiums."
+        },
+        {
+          "role": "user",
+          "content": "And what if I amended my tax return?"
+        },
+        {
+          "role": "assistant",
+          "content": "If it changes the income to determine the income - related monthly adjustment amounts your MAGI, let us know. We'll take care of it."
+        },
+        {
+          "role": "user",
+          "content": "How would my Medicare premiums be affected by amending my tax return if I am enrolled in Medicare?"
+        },
+        {
+          "role": "assistant",
+          "content": "Do you have Medicare already?"
+        },
+        {
+          "role": "user",
+          "content": "Well yeah, i'm already enjoying Medicare."
+        },
+        {
+          "role": "assistant",
+          "content": "Good. In that case, you can get information and services online, an even find out how to manage your benefits."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Medicare Benefits | Social Security Administration#2_0",
+            "1"
+          ]
+        ],
+        "reference_answer": "That's correct. They don't need to be on retirement plans to sign up. They can do this just for medical service.",
+        "target_act": "respond_solution",
+        "target_turn_id": 10,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "2",
+            "doc_id": "Medicare Benefits | Social Security Administration#2_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "3",
+            "doc_id": "Medicare Benefits | Social Security Administration#2_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "4",
+            "doc_id": "Medicare Benefits | Social Security Administration#2_0"
+          }
+        ]
+      },
+      "question_id": "q0000",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "03a78ea0b85872e6ab803a60c3105a01",
+      "turn_id": 11,
+      "question": "Is it okay if I ask another question? in relation to VR&E Independent Living track. Anyway, how do I apply just to see if there's a chance?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Can you please tell me if there are qualifications that need to be met for independent living services through the VR&E Independent Living track? "
+        },
+        {
+          "role": "assistant",
+          "content": "Do you have trouble performing normal daily activities such as bathing and dressing? "
+        },
+        {
+          "role": "user",
+          "content": "I do not have issues with normal daily routine, no. "
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        },
+        {
+          "role": "user",
+          "content": "How do I get independent living services through VR&E? "
+        },
+        {
+          "role": "assistant",
+          "content": "Do you have a serious employment handicap? "
+        },
+        {
+          "role": "user",
+          "content": "I am not handicapped, no. "
+        },
+        {
+          "role": "assistant",
+          "content": "In that case, I am very sorry but you will not be able to access independent living services through that organization. "
+        },
+        {
+          "role": "user",
+          "content": "One more thing to add to the VR&E facilities. Are these services available to family members of service members and veterans?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, dependent family members can get counseling services, training, and education benefits."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "va",
+            "VR&E Independent Living Track | Veterans Affairs#1_0",
+            "15"
+          ]
+        ],
+        "reference_answer": "You can go to eBenefits to apply ",
+        "target_act": "respond_solution",
+        "target_turn_id": 12,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "47",
+            "doc_id": "VR&E Independent Living Track | Veterans Affairs#1_0"
+          }
+        ]
+      },
+      "question_id": "q0001",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "b28b266e136a47a6025cd14f9d76ef7c",
+      "turn_id": 5,
+      "question": "Is it okay if I bring a copy of my ownership proof?",
+      "history": [
+        {
+          "role": "user",
+          "content": "I need help on how to calculate the fees of a commercial vehicle."
+        },
+        {
+          "role": "assistant",
+          "content": "For that, you have to use the charts for the registration fee and the county use tax."
+        },
+        {
+          "role": "user",
+          "content": "Please tell me more about the county use tax chart for counties outside New York City,"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use the chart to determine the use taxes and supplemental fees for all original registrations and renewals. For example, the amount of sales tax depends on your locality and what was the purchase price. You can know more about the current rates by jurisdiction at the Department of Taxation and Finance website."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "Register a vehicle when you are out-of-state#1_0",
+            "3"
+          ]
+        ],
+        "reference_answer": "proof of ownership must be original",
+        "target_act": "respond_solution",
+        "target_turn_id": 6,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "6",
+            "doc_id": "Register a vehicle when you are out-of-state#1_0"
+          }
+        ]
+      },
+      "question_id": "q0002",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "5bbe877fe3d678b359441836bfe90cdd",
+      "turn_id": 9,
+      "question": "What happens when the new owner applies for a registration and a title certificate?",
+      "history": [
+        {
+          "role": "user",
+          "content": "I want to remove a lienholder from a title, please tell me if I can."
+        },
+        {
+          "role": "assistant",
+          "content": "Do you need to remove a lienholder from a title certificate?"
+        },
+        {
+          "role": "user",
+          "content": "Yes, I need it."
+        },
+        {
+          "role": "assistant",
+          "content": "Are you selling a vehicle?"
+        },
+        {
+          "role": "user",
+          "content": "Not at this time but maybe I will."
+        },
+        {
+          "role": "assistant",
+          "content": "Are you interested in getting a lien free title?"
+        },
+        {
+          "role": "user",
+          "content": "No, I'm not interested."
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "Remove a lienholder from a title#1_0",
+            "12"
+          ]
+        ],
+        "reference_answer": "The DMV receives the certificate of title and proof that the lien is satisfied.",
+        "target_act": "respond_solution",
+        "target_turn_id": 10,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "36",
+            "doc_id": "Remove a lienholder from a title#1_0"
+          }
+        ]
+      },
+      "question_id": "q0003",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "7098b5a0ec69a517ce095162008a7c93",
+      "turn_id": 7,
+      "question": "Ok then i heard well. Going back for the road test stuff, you told me about things i need to focus, but i was wondering how much i need to go with supervised driving before going for the real thing?",
+      "history": [
+        {
+          "role": "user",
+          "content": "How do I exchange my out-of-state drivers license if I have just moved into this state? "
+        },
+        {
+          "role": "assistant",
+          "content": "You must exchange your license from your prior state within 30 days of moving here and now becoming a resident of our state of New York. "
+        },
+        {
+          "role": "user",
+          "content": "Does that thirty day rule still apply if I have moved here from a province of Canada? "
+        },
+        {
+          "role": "assistant",
+          "content": "It does. "
+        },
+        {
+          "role": "user",
+          "content": "But, once again, regarding the certificate, did you mention a different one from pre-licensing, and that it was valid for a longer period of time?"
+        },
+        {
+          "role": "assistant",
+          "content": "That would be Student Completion Certificate, and that will be valid for a two years period, unlike your Pre-licensing that only is valid for one year."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "Prepare for your road test#3_0",
+            "9"
+          ]
+        ],
+        "reference_answer": "Very well, that's important. Well, as you are under 18, the minimum hour requirement would be 50 hours of supervised practice driving.",
+        "target_act": "respond_solution",
+        "target_turn_id": 9,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "39",
+            "doc_id": "Prepare for your road test#3_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "40",
+            "doc_id": "Prepare for your road test#3_0"
+          }
+        ]
+      },
+      "question_id": "q0004",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "182f7c7a8cdc353523651c71a0ea362b",
+      "turn_id": 12,
+      "question": "what the area code",
+      "history": [
+        {
+          "role": "user",
+          "content": "will you tell a motorist if i search their records?"
+        },
+        {
+          "role": "assistant",
+          "content": "yes. records of searches are public records"
+        },
+        {
+          "role": "assistant",
+          "content": "did you ask the dmv if your records were searched?"
+        },
+        {
+          "role": "user",
+          "content": "Yes"
+        },
+        {
+          "role": "assistant",
+          "content": "the dmv supplies the name and business address of the DIAL - IN account holder"
+        },
+        {
+          "role": "user",
+          "content": "I'd like to ask you another question about the escrow account. Isn't it true that everyone can open an escrow account?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, that's correct. Any person who frequently process any or all of the dmv products and services can do it."
+        },
+        {
+          "role": "user",
+          "content": "By the way, what about browser compatibility?"
+        },
+        {
+          "role": "assistant",
+          "content": "please visit https://encryption.ny.gov"
+        },
+        {
+          "role": "user",
+          "content": "how do i contact dmv about my dial-in search account?"
+        },
+        {
+          "role": "assistant",
+          "content": "you can contact use at : NYSDMV DIAL - IN AccountsRoom 2316 Empire State PlazaAlbany"
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "DIAL-IN search accounts#3_0",
+            "19"
+          ]
+        ],
+        "reference_answer": "12228",
+        "target_act": "respond_solution",
+        "target_turn_id": 13,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "68",
+            "doc_id": "DIAL-IN search accounts#3_0"
+          }
+        ]
+      },
+      "question_id": "q0005",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "18d982ad425d301ebeb8ccc1d70d455e",
+      "turn_id": 11,
+      "question": "You said to me before that i should return the benefits of my deseaced spouse, is that right?",
+      "history": [
+        {
+          "role": "user",
+          "content": "What Social Security benefits will my divorced husband receive in the event that I die?"
+        },
+        {
+          "role": "assistant",
+          "content": "Do you have a divorced spouse?"
+        },
+        {
+          "role": "user",
+          "content": "Yes, my ex-husband."
+        },
+        {
+          "role": "assistant",
+          "content": "In the event that you pass away, your ex-husband could get the same amount of benefits as your widower. This only applies if your marriage lasted 10 years or more."
+        },
+        {
+          "role": "user",
+          "content": "Perfect. Assume I'm going to get a government pension that isn't covered by social security, would that have an impact on my survivor benefits?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure, can do. On those cases, you SS benefits as survivor may well be affected."
+        },
+        {
+          "role": "user",
+          "content": "Oh, well i thought that, thanks for confirming. With these kind of thing, is there a chance to any other member of my family could get benefits?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yeah, under certain circumstances, certain family members are eligible, such as stepchild, grandchild, step grandchild or adopted child."
+        },
+        {
+          "role": "user",
+          "content": "Who can get benefits from a worker?"
+        },
+        {
+          "role": "assistant",
+          "content": "Those benefits can be paid to the worker's children and spouse they can get them if the worker has credits at least for one-half year."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Benefits Planner: Survivors | If You Are The Survivor | Social Security Administration#2_0",
+            "9"
+          ],
+          [
+            "ssa",
+            "Benefits Planner: Survivors | If You Are The Survivor | Social Security Administration#2_0",
+            "10"
+          ]
+        ],
+        "reference_answer": "That's correct. You have to return them",
+        "target_act": "respond_solution",
+        "target_turn_id": 12,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "35",
+            "doc_id": "Benefits Planner: Survivors | If You Are The Survivor | Social Security Administration#2_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "38",
+            "doc_id": "Benefits Planner: Survivors | If You Are The Survivor | Social Security Administration#2_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "39",
+            "doc_id": "Benefits Planner: Survivors | If You Are The Survivor | Social Security Administration#2_0"
+          }
+        ]
+      },
+      "question_id": "q0006",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "9afb0d42052ff442392d994cc0d1944a",
+      "turn_id": 6,
+      "question": "What do I do if I think that suspension information is wrong in my driving record abstract?",
+      "history": [
+        {
+          "role": "user",
+          "content": "What is shown on my lifetime driving record?"
+        },
+        {
+          "role": "assistant",
+          "content": "A lifetime driving record contains all the information DMV possesses about you."
+        },
+        {
+          "role": "assistant",
+          "content": "Is there any specific information you are seeking on your driving record such as suspensions and revocations?"
+        },
+        {
+          "role": "user",
+          "content": "Yes, will all suspensions on my license be shown on my driving record?"
+        },
+        {
+          "role": "assistant",
+          "content": "On your standard driving record, most suspensions will be removed 4 years from the suspension date. However, all suspensions that you have received since you've obtained your license will show up on your lifetime driving record."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "Lifetime driving records#3_0",
+            "25"
+          ]
+        ],
+        "reference_answer": "IPlease contact the DMV Call Center. They will be able to assist you with this problem.",
+        "target_act": "respond_solution",
+        "target_turn_id": 7,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "163",
+            "doc_id": "Lifetime driving records#3_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "164",
+            "doc_id": "Lifetime driving records#3_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "165",
+            "doc_id": "Lifetime driving records#3_0"
+          }
+        ]
+      },
+      "question_id": "q0007",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "61866429effde00e3941899fbdd8646e",
+      "turn_id": 8,
+      "question": "How will you reconstruct my records if I need them for a claim?",
+      "history": [
+        {
+          "role": "user",
+          "content": "I want to know about the fire you had and what to do if my military records are gone"
+        },
+        {
+          "role": "assistant",
+          "content": "In 1973 ,a fire at the National Personnel Records Center NPRC in St. Louis , Missouri , destroyed the records held for Veterans who were discharged from the Army and Air Force during certain periods of time .You can find out if your records may have been destroyed in this fire , and how to reconstruct your records to support a VA disability compensation claim."
+        },
+        {
+          "role": "assistant",
+          "content": "Do you know if your records were destroyed in the 1973 NPRC fire in St. Louis?"
+        },
+        {
+          "role": "user",
+          "content": "yes, I was in the Army and I think they are gone but not sure."
+        },
+        {
+          "role": "assistant",
+          "content": "Your records may have been destroyed in the fire if you were discharged from the Army between November 1 , 1912 , and January 1 , 1960 .The fire destroyed 80% of the records held for Veterans discharged from the Army during this time period ."
+        },
+        {
+          "role": "user",
+          "content": "How does VA reconstruct my records?"
+        },
+        {
+          "role": "assistant",
+          "content": "the NPRC searches for documents that may help to reconstruct your records "
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "va",
+            "Reconstruct Military Records Destroyed In NPRC Fire | Veterans Affairs#1_0",
+            "4"
+          ]
+        ],
+        "reference_answer": "We start by submitting a specific request to the NPRC for any additional service records they may have or can find for you .",
+        "target_act": "respond_solution",
+        "target_turn_id": 9,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "15",
+            "doc_id": "Reconstruct Military Records Destroyed In NPRC Fire | Veterans Affairs#1_0"
+          }
+        ]
+      },
+      "question_id": "q0008",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "9b5e5a5fe89ae38dbf3d4f21f56fa533",
+      "turn_id": 13,
+      "question": "I'll do. I even have on a stick note on the fridge. Sorry to ask again but, you told me before that i could file a supplemental claim, isn't?",
+      "history": [
+        {
+          "role": "user",
+          "content": "you can tell me what happens after I request a review on a fiduciary claim"
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, we can help you find out what happens after you request a decision review"
+        },
+        {
+          "role": "assistant",
+          "content": "Has the VA scheduled an exam for you?"
+        },
+        {
+          "role": "user",
+          "content": "no"
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        },
+        {
+          "role": "user",
+          "content": "can you tell me more about the supplemental claim?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can file a Supplemental Claim if you disagree with a Board's decision and have new and relevant evidence that supports your case "
+        },
+        {
+          "role": "user",
+          "content": "Another question, let's say I go and make an appeal,  what comes next to that after reviewing my case?"
+        },
+        {
+          "role": "assistant",
+          "content": "Well, meanwhile in review, you don't have to do anything. That is, of course, unless you receive a VA notification, probably asking you for more information."
+        },
+        {
+          "role": "assistant",
+          "content": "In this regard, i have to ask. Do you have any scheduled exam with VA?"
+        },
+        {
+          "role": "user",
+          "content": "Yeah, in fact, i have."
+        },
+        {
+          "role": "assistant",
+          "content": "Good. Then you must be sure to not miss them. O.K?"
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "va",
+            "Request a Board Appeal | Veterans Affairs#1_0",
+            "24"
+          ]
+        ],
+        "reference_answer": "That's correct. you can file one of those, if you disagree with the board decision.",
+        "target_act": "respond_solution",
+        "target_turn_id": 14,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "61",
+            "doc_id": "Request a Board Appeal | Veterans Affairs#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "62",
+            "doc_id": "Request a Board Appeal | Veterans Affairs#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "63",
+            "doc_id": "Request a Board Appeal | Veterans Affairs#1_0"
+          }
+        ]
+      },
+      "question_id": "q0009",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "10e4213ceda3e8fa272c56226ba0a295",
+      "turn_id": 9,
+      "question": "What languages is the application online available?  ",
+      "history": [
+        {
+          "role": "user",
+          "content": "Can you tell me about retirement benefits?"
+        },
+        {
+          "role": "assistant",
+          "content": "Do you need to know how to apply for retirement benefits?"
+        },
+        {
+          "role": "user",
+          "content": "Yes, I need to apply for Retirement Benefits."
+        },
+        {
+          "role": "assistant",
+          "content": "Social Security offers to fill out the application online that only takes about 15 minutes and is very easy."
+        },
+        {
+          "role": "user",
+          "content": "Can i take my application in another language other than English?"
+        },
+        {
+          "role": "assistant",
+          "content": "The online application will give you the option to make an appointment to apply for benefits in your preferred language."
+        },
+        {
+          "role": "user",
+          "content": "Can I return to a saved application later and how do I know if their are other questions for me to answer?"
+        },
+        {
+          "role": "assistant",
+          "content": "We will let you know if any other questions need to be answered and you can save your application if you need to leave it for any reason."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Retirement Benefits | Social Security Administration#1_0",
+            "5"
+          ]
+        ],
+        "reference_answer": "Currently it is only available in English online; but you can schedule an appointment to apply for benefits in your preferred language.",
+        "target_act": "respond_solution",
+        "target_turn_id": 10,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "15",
+            "doc_id": "Retirement Benefits | Social Security Administration#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "16",
+            "doc_id": "Retirement Benefits | Social Security Administration#1_0"
+          }
+        ]
+      },
+      "question_id": "q0010",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "a4e00234ba1a5aceea6c20a83c0be46e",
+      "turn_id": 8,
+      "question": "Also, do you have any knowledge of the hearing procedure? What happens if my permission is revoked?",
+      "history": [
+        {
+          "role": "user",
+          "content": "and can i request by mail?"
+        },
+        {
+          "role": "assistant",
+          "content": "of course You must send a printed copy of your application, the associated documents and the fee"
+        },
+        {
+          "role": "assistant",
+          "content": "Do you want more information?"
+        },
+        {
+          "role": "user",
+          "content": "do not"
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        },
+        {
+          "role": "user",
+          "content": "and should i have a zoning test?"
+        },
+        {
+          "role": "assistant",
+          "content": "If you don't have proof of zoning, don't submit an application with the DMV yet!"
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "About complaints and charges for repair and body shops#3_0",
+            "9"
+          ]
+        ],
+        "reference_answer": "If you are revoked, you must surrender all supplies and cease to operate.",
+        "target_act": "respond_solution",
+        "target_turn_id": 9,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "51",
+            "doc_id": "About complaints and charges for repair and body shops#3_0"
+          }
+        ]
+      },
+      "question_id": "q0011",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "9ba1db62210905c8df1cef4bb4d5c594",
+      "turn_id": 10,
+      "question": "Now I have a completely unrelated concern about the annual deadline. Are there any consequences if I don't re-certify my annual income and family size by the deadline?",
+      "history": [
+        {
+          "role": "user",
+          "content": "What steps can I take to successfully repay my federal student loan and avoid default?"
+        },
+        {
+          "role": "assistant",
+          "content": "It is important to stay on top of your loan information, and making sure to contact your loan servicer if you are having trouble making payments can help you avoid default."
+        },
+        {
+          "role": "assistant",
+          "content": "Do you want to know what happens if you don't make a payment on time or if you don't?"
+        },
+        {
+          "role": "user",
+          "content": "yes"
+        },
+        {
+          "role": "assistant",
+          "content": "ok note that if this happens your loan is delinquent and late fees may be charged. Even if you are behind on your loan, you can still avoid default, so it is important that you contact your loan manager immediately."
+        },
+        {
+          "role": "user",
+          "content": "Loan Consolidation is also something I'd like to learn about. What if I need to refinance a defaulted plus loan for my son's education?"
+        },
+        {
+          "role": "assistant",
+          "content": "The only income-driven plan you can choose is the Income-Contingent Repayment Plan (ICR)."
+        },
+        {
+          "role": "user",
+          "content": "I also want to ask about the loan agreement, what can I do to avoid non-compliance?"
+        },
+        {
+          "role": "assistant",
+          "content": "Take the time to fully understand your loan agreement and the types of loans you are receiving. It is also important that you do not borrow more than you need or more than you expect to be able to pay"
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "studentaid",
+            "Income-Driven Repayment Plans | Federal Student Aid#1_0",
+            "28"
+          ]
+        ],
+        "reference_answer": "In this instance, any unpaid interest will be capitalized added to the principal balance of your loans. This will increase the total cost of your loans over time, because you will then pay interest on the increased loan principal balance ",
+        "target_act": "respond_solution",
+        "target_turn_id": 11,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "131",
+            "doc_id": "Income-Driven Repayment Plans | Federal Student Aid#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "133",
+            "doc_id": "Income-Driven Repayment Plans | Federal Student Aid#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "134",
+            "doc_id": "Income-Driven Repayment Plans | Federal Student Aid#1_0"
+          }
+        ]
+      },
+      "question_id": "q0012",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "e1e50034c9bbde02ba2d71d586db6da4",
+      "turn_id": 8,
+      "question": "So you will not accept a notarized copy?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Hello I'm an immigrant hoping to get a Social Security Card, what is the procedure?"
+        },
+        {
+          "role": "assistant",
+          "content": "We will need to establish your Immigration Status through appropriate documents."
+        },
+        {
+          "role": "assistant",
+          "content": "Do you possess such documents?"
+        },
+        {
+          "role": "user",
+          "content": "I have no official documents of that sort."
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        },
+        {
+          "role": "user",
+          "content": "I hope there other ways to prove my status, are there?"
+        },
+        {
+          "role": "assistant",
+          "content": "We will inform DHS as soon as you receive a card."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Learn what documents you will need to get a Social Security Card | Social Security Administration#8_0",
+            "2"
+          ]
+        ],
+        "reference_answer": "Correct, we will not.",
+        "target_act": "respond_solution",
+        "target_turn_id": 9,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "3",
+            "doc_id": "Learn what documents you will need to get a Social Security Card | Social Security Administration#8_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "4",
+            "doc_id": "Learn what documents you will need to get a Social Security Card | Social Security Administration#8_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "5",
+            "doc_id": "Learn what documents you will need to get a Social Security Card | Social Security Administration#8_0"
+          }
+        ]
+      },
+      "question_id": "q0013",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "602b0f0e31a2dbba0e476958a6710709",
+      "turn_id": 5,
+      "question": "It doesn't matter. Aniway, lets say i apply to replace them. Can i do that by mail?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Hello, good afternoon. i would like to know what to do in case i lost IRP items?."
+        },
+        {
+          "role": "assistant",
+          "content": "So i understand that you have lost those items?"
+        },
+        {
+          "role": "user",
+          "content": "No, i haven't."
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "Replace IRP registration items#1_0",
+            "2"
+          ]
+        ],
+        "reference_answer": "Sure. You must complete and sign Schedule A&C, available on PDF. In part 1 of the document, you must check the box or boxes for \"Duplicate Cab Card\", \"Replacement Plate\" and or \"Replacement Sticker\"",
+        "target_act": "respond_solution",
+        "target_turn_id": 6,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "6",
+            "doc_id": "Replace IRP registration items#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "7",
+            "doc_id": "Replace IRP registration items#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "9",
+            "doc_id": "Replace IRP registration items#1_0"
+          }
+        ]
+      },
+      "question_id": "q0014",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "5acc9979eda48975022743c261561fe3",
+      "turn_id": 15,
+      "question": "Okay, that's it. Now, where do I learn more about mental health services provided by the VA?",
+      "history": [
+        {
+          "role": "user",
+          "content": "hi i'm looking for information on healthcare costs could you help me"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure. as an organization We are committed to providing free medical care for military service-related conditions and for veterans with catastrophic disabilities and disability ratings of at least 50%, as well as for those who cannot afford care"
+        },
+        {
+          "role": "assistant",
+          "content": "Want to find out more about Understanding VA Health Care Costs?"
+        },
+        {
+          "role": "user",
+          "content": "Yes"
+        },
+        {
+          "role": "assistant",
+          "content": "Are you able to get free health care from veterans as a veteran?"
+        },
+        {
+          "role": "user",
+          "content": "do not"
+        },
+        {
+          "role": "assistant",
+          "content": "Do you want to know if you have to pay for your care, tests or medications?"
+        },
+        {
+          "role": "user",
+          "content": "Yes"
+        },
+        {
+          "role": "assistant",
+          "content": "You may have to pay a fixed amount for some types of care, tests, and medications you receive from a VA healthcare provider or an approved community healthcare provider to treat conditions unrelated to your service."
+        },
+        {
+          "role": "assistant",
+          "content": "Do you know what the term unemployment means?"
+        },
+        {
+          "role": "user",
+          "content": "do not"
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        },
+        {
+          "role": "user",
+          "content": "What other services do they offer for free?"
+        },
+        {
+          "role": "assistant",
+          "content": "We also provide certain other services for free. These include readjustment counseling and related mental health services, care for problems related to MST military sexual sexual trauma, and a registry health exam to determine if you are at risk for health problems related to your military service."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "va",
+            "VA Mental Health Services | Veterans Affairs#1_0",
+            "28"
+          ]
+        ],
+        "reference_answer": "] Get answers to other questions you may have about our services . Being diagnosed with a mental health condition or seeking mental health care doesn t automatically put work - related credentials , such as security",
+        "target_act": "respond_solution",
+        "target_turn_id": 16,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "114",
+            "doc_id": "VA Mental Health Services | Veterans Affairs#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "115",
+            "doc_id": "VA Mental Health Services | Veterans Affairs#1_0"
+          }
+        ]
+      },
+      "question_id": "q0015",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "144c878174cf8b8007fbb735120b147c",
+      "turn_id": 13,
+      "question": "And if I'm a higher-income beneficiary, what happens then?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Hello there. What can you tell me about medicare premiums?"
+        },
+        {
+          "role": "assistant",
+          "content": "The law requires an adjustment to your monthly Medicare Part B medical insurance and Medicare prescription drug coverage premiums. This affects less than five percent of people with Medicare. Most people don t pay higher premiums."
+        },
+        {
+          "role": "user",
+          "content": "What if I suddenly earn a lot more at my work?"
+        },
+        {
+          "role": "assistant",
+          "content": "Do you have a higher income now?"
+        },
+        {
+          "role": "user",
+          "content": "No, I'm just asking."
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        },
+        {
+          "role": "user",
+          "content": "What would you do if you determine that I'm a higher-income beneficiary, anyway?"
+        },
+        {
+          "role": "assistant",
+          "content": "You'd pay a larger percentage of the total cost of Part B based on the income you normally report to the Internal Revenue Service IRS. You'd pay monthly Part B premiums equal to 35, 50, 65, 80, or 85 percent of the total cost, depending on what you report to the IRS."
+        },
+        {
+          "role": "user",
+          "content": "What should I do if my tax return changes?"
+        },
+        {
+          "role": "assistant",
+          "content": "It is important that you contact us to make the respective changes."
+        },
+        {
+          "role": "user",
+          "content": "I'm also curious about Tax Return. What if I filed an amended tax return?"
+        },
+        {
+          "role": "assistant",
+          "content": "In that case, if it changes the income to determine the income-related monthly adjustment amounts your MAGI, you should inform us about it."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Benefits Planner: Retirement | Medicare Premiums | SSA#1_0",
+            "6"
+          ]
+        ],
+        "reference_answer": "Then we deduct this amount from your monthly Social Security payments regardless of how you usually pay your monthly prescription plan premiums.",
+        "target_act": "respond_solution",
+        "target_turn_id": 14,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "29",
+            "doc_id": "Benefits Planner: Retirement | Medicare Premiums | SSA#1_0"
+          }
+        ]
+      },
+      "question_id": "q0016",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "ec0ed217f3a6183ca714acac024e1c0d",
+      "turn_id": 12,
+      "question": "What do I do if I am interested in subscribing to this service?",
+      "history": [
+        {
+          "role": "user",
+          "content": "How do I send the application for Veteran status designation by mail?"
+        },
+        {
+          "role": "assistant",
+          "content": "You would have to send a completed Application for Permit, driver license or non-driver ID card."
+        },
+        {
+          "role": "assistant",
+          "content": "Did you apply to have the Veteran Indicator added to your license, permit or non-driver ID and charged a document fee?"
+        },
+        {
+          "role": "user",
+          "content": "No, I was not charged a document fee."
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        },
+        {
+          "role": "user",
+          "content": "What if I want to change my standard license to a REAL ID while adding my veteran status?"
+        },
+        {
+          "role": "assistant",
+          "content": "You would have to come into a DMV office for that change."
+        },
+        {
+          "role": "user",
+          "content": "Another question about my request on DMV, what happens if I don't have any letterhead?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can send the request on your monthly statement."
+        },
+        {
+          "role": "user",
+          "content": "and can I write a check with the outstanding balance?"
+        },
+        {
+          "role": "assistant",
+          "content": "of course If there is a remaining balance in your account, you can write a refund check, or you can transfer the balance to another escrow account you have with the DMV."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "Escrow accounts#3_0",
+            "17"
+          ]
+        ],
+        "reference_answer": "you must download and complete these forms",
+        "target_act": "respond_solution",
+        "target_turn_id": 13,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "78",
+            "doc_id": "Escrow accounts#3_0"
+          }
+        ]
+      },
+      "question_id": "q0017",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "87d743428991753310600e9ca09cc153",
+      "turn_id": 12,
+      "question": " How can I use my MGIB-AD education benefits?",
+      "history": [
+        {
+          "role": "user",
+          "content": "can you give me details of Montgomery GI Bill Active Duty"
+        },
+        {
+          "role": "assistant",
+          "content": "The Montgomery GI Bill Active Duty MGIB - AD can help you pay for education and training programs"
+        },
+        {
+          "role": "assistant",
+          "content": "you ve served at least 2 years on active duty"
+        },
+        {
+          "role": "user",
+          "content": "yes"
+        },
+        {
+          "role": "assistant",
+          "content": "find out if you qualify for the MGIB - AD program"
+        },
+        {
+          "role": "user",
+          "content": "Am I eligible for education benefits through the MGIB-AD program?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can get education benefits through this program if you were honorably discharged and you meet the requirements of one of the categories below"
+        },
+        {
+          "role": "user",
+          "content": "How much continuous service time does it take to have the benefit?"
+        },
+        {
+          "role": "assistant",
+          "content": " 3 years "
+        },
+        {
+          "role": "user",
+          "content": "and if you don't have them?"
+        },
+        {
+          "role": "assistant",
+          "content": "could not opt for the service"
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "va",
+            "Montgomery GI Bill Active Duty (MGIB-AD) | Veterans Affairs#1_0",
+            "20"
+          ]
+        ],
+        "reference_answer": "You can use your GI Bill benefits in many ways to advance your education and training . Find out how to use your GI Bill benefit",
+        "target_act": "respond_solution",
+        "target_turn_id": 13,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "111",
+            "doc_id": "Montgomery GI Bill Active Duty (MGIB-AD) | Veterans Affairs#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "112",
+            "doc_id": "Montgomery GI Bill Active Duty (MGIB-AD) | Veterans Affairs#1_0"
+          }
+        ]
+      },
+      "question_id": "q0018",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "ac4538e0acce83a99457cbe6fc2996db",
+      "turn_id": 15,
+      "question": "can we get more help since COVID-19 is affecting so many people and our finances?",
+      "history": [
+        {
+          "role": "user",
+          "content": "I could use help with a loan that is giving me problems"
+        },
+        {
+          "role": "assistant",
+          "content": "Do you need help with your defaulted loan?"
+        },
+        {
+          "role": "user",
+          "content": "no I need more information on what I can do and such"
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        },
+        {
+          "role": "user",
+          "content": "how do I work on paying my defaulted Perkins loan?"
+        },
+        {
+          "role": "assistant",
+          "content": "You will need to make a full monthly payment each month, within 20 days of the due date, for nine consecutive months. Your required monthly payment amount is determined by your loan holder. "
+        },
+        {
+          "role": "user",
+          "content": "I was laid off last year and started a new job two months ago. Will my wages continue to be garnished?"
+        },
+        {
+          "role": "assistant",
+          "content": "This is definitely something that you should bring up at the hearing. Since you have been employed for less than 12 months after having previously been involuntarily separated from your employment, it may be ruled that your wages cannot be garnished at this time."
+        },
+        {
+          "role": "user",
+          "content": "Sure.  I'll have to inquire about the Federal Perkins Loan Program now. Where can I get more details on this?"
+        },
+        {
+          "role": "assistant",
+          "content": "I can show you where to go for information about your Perkins Loan"
+        },
+        {
+          "role": "user",
+          "content": "Ok thanks for the warning,. something else I would like to have more understanding of loan transfers, could you help me?"
+        },
+        {
+          "role": "assistant",
+          "content": "Of course In some cases, we need to transfer loans from one administrator to another administrator.\n"
+        },
+        {
+          "role": "user",
+          "content": "If you're in default on a federal student loan, I just want to make sure you know I'm not discouraged. Should we choose our repayment plan for Direct Consolidation Loans?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, if you make three voluntary, on-time, full monthly payments before consolidating, you can choose from any of the repayment plans available to Direct Consolidation Loan borrowers."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "studentaid",
+            "Getting Out of Default | Federal Student Aid#1_0",
+            "4"
+          ]
+        ],
+        "reference_answer": "Yes, the U.S. Department of Education has stopped collection activity on defaulted federally owned student loans and/or grant overpayments. Interest is temporarily set at 0% on defaulted federally owned student aid debt. This 0% interest and stopped collections period will last from March 13, 2020, through Sept. 30, 2020. ",
+        "target_act": "respond_solution",
+        "target_turn_id": 16,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "8",
+            "doc_id": "Getting Out of Default | Federal Student Aid#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "10",
+            "doc_id": "Getting Out of Default | Federal Student Aid#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "11",
+            "doc_id": "Getting Out of Default | Federal Student Aid#1_0"
+          }
+        ]
+      },
+      "question_id": "q0019",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "d1c08e54fee20867b26f1aee589f52cf",
+      "turn_id": 8,
+      "question": "What if I'm helping my mother apply?",
+      "history": [
+        {
+          "role": "user",
+          "content": "How soon do someone need to apply for disability benefits?"
+        },
+        {
+          "role": "assistant",
+          "content": "You need to apply as soon as you have been classified as disabled."
+        },
+        {
+          "role": "assistant",
+          "content": "Are you ready now?"
+        },
+        {
+          "role": "user",
+          "content": "No I'm missing information."
+        },
+        {
+          "role": "assistant",
+          "content": "Are you hearing impaired?"
+        },
+        {
+          "role": "user",
+          "content": "Yes I'm hard of hearing."
+        },
+        {
+          "role": "assistant",
+          "content": "Either you can call us at TTY at or visit your local Social Security office."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Benefits Planner: Disability | How You Apply | Social Security Administration#1_0",
+            "2"
+          ]
+        ],
+        "reference_answer": "Read this information.",
+        "target_act": "respond_solution",
+        "target_turn_id": 9,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "11",
+            "doc_id": "Benefits Planner: Disability | How You Apply | Social Security Administration#1_0"
+          }
+        ]
+      },
+      "question_id": "q0020",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "5ddf6addd266da1a9809d784c59d7d17",
+      "turn_id": 10,
+      "question": "Thank you. I'd really like to learn about the disability benefits, what if I put it to use at work?",
+      "history": [
+        {
+          "role": "user",
+          "content": "How do I know if I qualify for disability benefits?"
+        },
+        {
+          "role": "assistant",
+          "content": "Have you read the Disability Starter Kit? It lets you know what you will need in order to qualify."
+        },
+        {
+          "role": "user",
+          "content": "Yes but I need to know when I should apply. Can you help me?"
+        },
+        {
+          "role": "assistant",
+          "content": "You should apply as soon as you become disabled."
+        },
+        {
+          "role": "assistant",
+          "content": "Have you already been officially declared to have a disability?"
+        },
+        {
+          "role": "user",
+          "content": "I mean, I haven't gotten a doctor to say it yet but I feel like I am."
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        },
+        {
+          "role": "user",
+          "content": "ok anyway, once I get the official stuff from my doctor, how do I apply for disability?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can apply for benefits either online, or over the phone by calling 1-800-772-1213."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Learn what documents you will need to get a Social Security Card | Social Security Administration#16_0",
+            "20"
+          ]
+        ],
+        "reference_answer": "If you use it to work, we will inform DHS.",
+        "target_act": "respond_solution",
+        "target_turn_id": 11,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "82",
+            "doc_id": "Learn what documents you will need to get a Social Security Card | Social Security Administration#16_0"
+          }
+        ]
+      },
+      "question_id": "q0021",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "4954b4ba253e6853f4c64925a9fddf3e",
+      "turn_id": 11,
+      "question": "if i am a member?",
+      "history": [
+        {
+          "role": "user",
+          "content": "what happens after After you apply for health care benefits"
+        },
+        {
+          "role": "assistant",
+          "content": " After you ve applied for VA health carewe ll send you a letter in the mail to let you know if your application has been approved"
+        },
+        {
+          "role": "user",
+          "content": " If you approve my application, what do I do next?"
+        },
+        {
+          "role": "assistant",
+          "content": "Wait for your welcome call from VA . We ll call you to welcome you to the VA health care program , help you with scheduling your first doctor s appointment , and answer any questions you may have about your health care benefits"
+        },
+        {
+          "role": "user",
+          "content": "I see. I'd like to ask about VA health care benefits. Is it possible for me to be qualified for the TRICARE program?"
+        },
+        {
+          "role": "assistant",
+          "content": "must meet the requirements"
+        },
+        {
+          "role": "user",
+          "content": "tell me the questions i must answer"
+        },
+        {
+          "role": "assistant",
+          "content": " you may qualify for health care benefits. In certain cases, you may also qualify for health care benefits due to a disability related to your Veteran s service"
+        },
+        {
+          "role": "user",
+          "content": "can you give me details of The Camp Lejeune Family Member Program\n"
+        },
+        {
+          "role": "assistant",
+          "content": " you may have had contact with contaminants in the drinking water there . Scientific and medical evidence has shown an association between exposure to these contaminants and the development of certain diseases later on"
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "va",
+            "Family And Caregiver Health Benefits | Veterans Affairs#1_0",
+            "5"
+          ]
+        ],
+        "reference_answer": "you may qualify for health care benefits and other caregiver support through the Program of Comprehensive Assistance for Family Caregivers ",
+        "target_act": "respond_solution",
+        "target_turn_id": 12,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "23",
+            "doc_id": "Family And Caregiver Health Benefits | Veterans Affairs#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "24",
+            "doc_id": "Family And Caregiver Health Benefits | Veterans Affairs#1_0"
+          }
+        ]
+      },
+      "question_id": "q0022",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "a83f7904b1372cbcd4ba166edc6e8f76",
+      "turn_id": 13,
+      "question": "Regarding my benefits, can you explain how my impairment rating works when I'm in a cast?",
+      "history": [
+        {
+          "role": "user",
+          "content": "I wanted to know about my disability rating when I have a cast?"
+        },
+        {
+          "role": "assistant",
+          "content": "Are you recovering from surgery or a disability related to your military service that’s left you unable to move?"
+        },
+        {
+          "role": "user",
+          "content": "no"
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        },
+        {
+          "role": "user",
+          "content": "can I also ask about disability benefits and who gets them when you have trouble with mobility?"
+        },
+        {
+          "role": "assistant",
+          "content": "Veterans are covered by the benefits"
+        },
+        {
+          "role": "user",
+          "content": "With regards in filing a claim for my disability compensation, what documents should I provide with my application?"
+        },
+        {
+          "role": "assistant",
+          "content": "You will need to present evidence that supports documents such as a doctor's report or the results of medical exams that show that your disability prevents you from keeping a steady job. We will also review your work and educational history."
+        },
+        {
+          "role": "user",
+          "content": "May I ask something, regarding VA Disability Benefits . What are the requirements to get those benefits?"
+        },
+        {
+          "role": "assistant",
+          "content": "You need to meet certain requirements if you had surgery"
+        },
+        {
+          "role": "user",
+          "content": "I understand but you haven't told me what the requirements are? Do they have any additional form?"
+        },
+        {
+          "role": "assistant",
+          "content": "An Application for Annual Clothing Allowance VA Form 10 - 8678 Download VA Form 10 - 8678 PDF"
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "va",
+            "Temporary Disability Rating After Surgery Or Cast | Veterans Affairs#1_0",
+            "10"
+          ]
+        ],
+        "reference_answer": " If you had an injury that resulted in a 30% disability rating and then needed surgery you would be given a temporary rating of 100% since we don't know if the surgery helped.",
+        "target_act": "respond_solution",
+        "target_turn_id": 14,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "34",
+            "doc_id": "Temporary Disability Rating After Surgery Or Cast | Veterans Affairs#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "35",
+            "doc_id": "Temporary Disability Rating After Surgery Or Cast | Veterans Affairs#1_0"
+          }
+        ]
+      },
+      "question_id": "q0023",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "4727ce47d82db64619f4d73a7d41dc91",
+      "turn_id": 9,
+      "question": "Is there a way to calculate how much my family would get if I die right now?",
+      "history": [
+        {
+          "role": "user",
+          "content": "What should I do if a deceased family member received monthly benefits?"
+        },
+        {
+          "role": "assistant",
+          "content": "Were the deceased receiving monthly Social Security benefits?"
+        },
+        {
+          "role": "user",
+          "content": "Yes, he was."
+        },
+        {
+          "role": "assistant",
+          "content": "then all the payments received the month of his death and after must be returned to Social Security."
+        },
+        {
+          "role": "user",
+          "content": "Who can receive the survivor benefits?"
+        },
+        {
+          "role": "assistant",
+          "content": "Family members that can receive the benefits include a widow or widower at least age 60 (50 if disabled), a surviving divorced spouse, etc."
+        },
+        {
+          "role": "user",
+          "content": "How many credits do I have to earn for my family members to get Social Security benefits after my death?"
+        },
+        {
+          "role": "assistant",
+          "content": "It depends on your age when you die, but nobody needs more than 40 credits and 10 years of work to be eligible for any social security benefit."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Benefits Planner: Survivors | Planning For Your Survivors | Social Security Administration#2_0",
+            "21"
+          ]
+        ],
+        "reference_answer": "You can use our online Benefit Calculators for an estimate.",
+        "target_act": "respond_solution",
+        "target_turn_id": 10,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "73",
+            "doc_id": "Benefits Planner: Survivors | Planning For Your Survivors | Social Security Administration#2_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "74",
+            "doc_id": "Benefits Planner: Survivors | Planning For Your Survivors | Social Security Administration#2_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "75",
+            "doc_id": "Benefits Planner: Survivors | Planning For Your Survivors | Social Security Administration#2_0"
+          }
+        ]
+      },
+      "question_id": "q0024",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "0ae7a872cc0867ce217ca4f26fedd6df",
+      "turn_id": 6,
+      "question": "How do I have an icon added to my driver license?",
+      "history": [
+        {
+          "role": "user",
+          "content": "I need to have an adventure license icon removed from my Driver License."
+        },
+        {
+          "role": "assistant",
+          "content": "You will need to contact the agency, Parks, or DEC that issued the lifetime license, privilege, or credential and request that they notify DMV to remove the icon. "
+        },
+        {
+          "role": "assistant",
+          "content": "Will you be doing this through a visit at a DMV office?"
+        },
+        {
+          "role": "user",
+          "content": "Yes. I probably will be."
+        },
+        {
+          "role": "assistant",
+          "content": "In that case, you will be charged an amendment fee as required by the Vehicle and Traffic Law. It will be $12.50 for driver licenses or permits and $5.00 for ID cards."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "NY State Adventure License FAQs#3_0",
+            "3"
+          ]
+        ],
+        "reference_answer": "You have two options to accomplish this. You can go online to the New York State website or visit a New York State DMV office and present the required proof.",
+        "target_act": "respond_solution",
+        "target_turn_id": 7,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "8",
+            "doc_id": "NY State Adventure License FAQs#3_0"
+          }
+        ]
+      },
+      "question_id": "q0025",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "a7e25ea1e8cd84d339eb18fd14d252d9",
+      "turn_id": 9,
+      "question": "Can I get the IRP registration transferred at the customer service counter at the Albany DMV?",
+      "history": [
+        {
+          "role": "user",
+          "content": "I need to transfer an IRP registration."
+        },
+        {
+          "role": "assistant",
+          "content": "I can assist you with that. Will you be transferring an IRP registration and apportioned plates?"
+        },
+        {
+          "role": "user",
+          "content": "No, just the IRP registration."
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        },
+        {
+          "role": "user",
+          "content": "Can I transfer the IRP registration online?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes. You can apply to transfer an IRP registration online by using the New York State One Stop Credentialing and Registration system."
+        },
+        {
+          "role": "user",
+          "content": "Can I request that the IRB transfer the registration when I buy a new vehicle?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes. When you buy or register your new vehicle, you can request that the IRB transfer the registration."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "Transfer IRP registration#1_0",
+            "8"
+          ]
+        ],
+        "reference_answer": "Yes. You can transfer an IRP registration there. Be sure to bring all items required to make the transfer.",
+        "target_act": "respond_solution",
+        "target_turn_id": 10,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "24",
+            "doc_id": "Transfer IRP registration#1_0"
+          }
+        ]
+      },
+      "question_id": "q0026",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "05b7416812f68c426b36f7ae760bae45",
+      "turn_id": 13,
+      "question": "very good, also would like to know how to sign up for direct deposit? because I am not currently receiving benefits but I plan to apply soon.",
+      "history": [
+        {
+          "role": "user",
+          "content": "Hello, I am a bit confused about signing up for direct deposit. I hope you can answer a few questions I have."
+        },
+        {
+          "role": "assistant",
+          "content": "Of course. Are you already receiving benefits?"
+        },
+        {
+          "role": "user",
+          "content": "Yes, I am."
+        },
+        {
+          "role": "assistant",
+          "content": "Do you already receive Social Security or SSI benefits and you have a bank account?"
+        },
+        {
+          "role": "user",
+          "content": "Yes, that'd be me."
+        },
+        {
+          "role": "assistant",
+          "content": "Do you plan to sign up for Direct Deposit by starting or changing Direct Deposit online Social Security benefits only?"
+        },
+        {
+          "role": "user",
+          "content": "No. No, you see, I'd prefer to do it another way, if possible."
+        },
+        {
+          "role": "assistant",
+          "content": "Do you plan to sign up by contacting your bank, credit union or savings and loan association?"
+        },
+        {
+          "role": "user",
+          "content": "No, sorry."
+        },
+        {
+          "role": "assistant",
+          "content": "Do you plan to sign up by calling Social Security toll-free at 1-800-772-1213 or TTY 1-800-325-0778 then?"
+        },
+        {
+          "role": "user",
+          "content": "No, doing this over the phone won't work out for me."
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Social Security Direct Deposit | Social Security Administration#2_0",
+            "7"
+          ]
+        ],
+        "reference_answer": "tell the Social Security representative when you apply for the benefits you want to sign up for Direct Deposit",
+        "target_act": "respond_solution",
+        "target_turn_id": 14,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "27",
+            "doc_id": "Social Security Direct Deposit | Social Security Administration#2_0"
+          }
+        ]
+      },
+      "question_id": "q0027",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "84fd6051af7c0b030919f9e11f1c4c29",
+      "turn_id": 7,
+      "question": "What if I use my motorcycle only on the outskirts of the city?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Hi, I am planning to move. What should I do with my license plates if I move from New York?"
+        },
+        {
+          "role": "assistant",
+          "content": "Do you want to register your vehicle in another US state?"
+        },
+        {
+          "role": "user",
+          "content": "Yes"
+        },
+        {
+          "role": "assistant",
+          "content": "okay. for that you must deliver the registration and license plates of your vehicle to the New York DMV"
+        },
+        {
+          "role": "user",
+          "content": "On a somewhat related note, say I have processed the the transfer of registration and license plate,I own a motorcycle, do I need to get insurance for it?"
+        },
+        {
+          "role": "assistant",
+          "content": "If you're going to use your motorcycle on any public road or highway you must have insurance coverage. Motorcycle registrations are only valid for one year and expire on April 30."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "New York State Insurance Requirements#3_0",
+            "11"
+          ]
+        ],
+        "reference_answer": "Any public road counts so you have to get insurance coverage.",
+        "target_act": "respond_solution",
+        "target_turn_id": 8,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "49",
+            "doc_id": "New York State Insurance Requirements#3_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "50",
+            "doc_id": "New York State Insurance Requirements#3_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "51",
+            "doc_id": "New York State Insurance Requirements#3_0"
+          }
+        ]
+      },
+      "question_id": "q0028",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "c29f31ea765c0f801dad9bb4e7eaade9",
+      "turn_id": 13,
+      "question": "How can I estimate boat and trailer fees?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Hello I need information about What are the acceptable proofs of ownership?"
+        },
+        {
+          "role": "assistant",
+          "content": "Do you want to buy the ATV from an out-of-state ATV dealer?"
+        },
+        {
+          "role": "user",
+          "content": "Yes"
+        },
+        {
+          "role": "assistant",
+          "content": "If you purchase the ATV from an out-of-the-state ATV dealer, acceptable proof of ownership may include a manufacturer's Certificate of Origin or a manufacturer's Declaration of Origin, and the dealer's bill of sale."
+        },
+        {
+          "role": "user",
+          "content": "Another question for the estimation of the trailer and boat registration fees.Are the fees for the boat and the trailer the same?"
+        },
+        {
+          "role": "assistant",
+          "content": "No boat and trailer fees are calculated differently and can't be estimated online."
+        },
+        {
+          "role": "user",
+          "content": "Can I transfer fees from one vehicle to another?"
+        },
+        {
+          "role": "assistant",
+          "content": "If you transfer the registration and plates from another vehicle, you don't need to ay the plate fees or MCTD fee and you may be able to transfer the registration fees to your new vehicle."
+        },
+        {
+          "role": "user",
+          "content": "What happens if I just need to transfer from one vehicle to another?"
+        },
+        {
+          "role": "assistant",
+          "content": "You will not have to pay the plate fees or MCTD fee and you may be able to transfer the registration fees to your new vehicle."
+        },
+        {
+          "role": "user",
+          "content": "Can I estimate fees and taxes online?"
+        },
+        {
+          "role": "assistant",
+          "content": "The online estimate does not include the sales tax."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "Estimate registration fees and taxes#1_0",
+            "7"
+          ]
+        ],
+        "reference_answer": "You can't use the online service to estimate them.  You will need to see register a trailer or register a boat for how to estimate these registration fees.",
+        "target_act": "respond_solution",
+        "target_turn_id": 14,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "22",
+            "doc_id": "Estimate registration fees and taxes#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "23",
+            "doc_id": "Estimate registration fees and taxes#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "24",
+            "doc_id": "Estimate registration fees and taxes#1_0"
+          }
+        ]
+      },
+      "question_id": "q0029",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "3fc78367ce7e31c076554b61faa2cb47",
+      "turn_id": 7,
+      "question": "Were you involved in this investigation?",
+      "history": [
+        {
+          "role": "user",
+          "content": "hi i need help about Can I get benefits by volunteering for research involving chemical and biological testing?"
+        },
+        {
+          "role": "assistant",
+          "content": "Are you one of the 60,000 veterans who volunteered?"
+        },
+        {
+          "role": "user",
+          "content": "do not"
+        },
+        {
+          "role": "assistant",
+          "content": "Were you involved in this investigation?"
+        },
+        {
+          "role": "user",
+          "content": "do not"
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "va",
+            "Mustard Gas Or Lewisite Exposure | Veterans Affairs#1_0",
+            "6"
+          ]
+        ],
+        "reference_answer": "Select merchant sailors were also exposed in Bari, Italy.",
+        "target_act": "respond_solution",
+        "target_turn_id": 8,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "50",
+            "doc_id": "Mustard Gas Or Lewisite Exposure | Veterans Affairs#1_0"
+          }
+        ]
+      },
+      "question_id": "q0030",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "e08ed76350a0bb10a8632ed43e3b9f52",
+      "turn_id": 8,
+      "question": "By calling 1 - 800 - 772 - 1213 will you answer any questions regarding disability benefits?",
+      "history": [
+        {
+          "role": "user",
+          "content": "What is required to apply for disability benefits?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure, you're mainly asked to check the Starter Kit for Disabled Children."
+        },
+        {
+          "role": "assistant",
+          "content": "If you require advice with the online report you can tell us."
+        },
+        {
+          "role": "user",
+          "content": "What does this online process consist of?"
+        },
+        {
+          "role": "assistant",
+          "content": "If the child has a disability related to deafness or has hearing problems, you must report it through an online registration."
+        },
+        {
+          "role": "user",
+          "content": "Okay, what else can you tell me about it?"
+        },
+        {
+          "role": "assistant",
+          "content": "To be more explicit in the information you can call us at 1 - 800 - 325 - 0778."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Apply For A Child (Under Age 18) | Disability Benefits | SSA#2_0",
+            "4"
+          ]
+        ],
+        "reference_answer": "When calling this number, you will be given all the instructions on the steps to follow.",
+        "target_act": "respond_solution",
+        "target_turn_id": 9,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "17",
+            "doc_id": "Apply For A Child (Under Age 18) | Disability Benefits | SSA#2_0"
+          }
+        ]
+      },
+      "question_id": "q0031",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "b380bdd364750ae61f30d8ee96049841",
+      "turn_id": 10,
+      "question": "any more resources for the parents?",
+      "history": [
+        {
+          "role": "user",
+          "content": "why should I go to school?"
+        },
+        {
+          "role": "assistant",
+          "content": "A college education = more money, more job options, and more freedom."
+        },
+        {
+          "role": "assistant",
+          "content": "Would you like to look at a chart that shows how you make more money as you get more education?"
+        },
+        {
+          "role": "user",
+          "content": "yeah"
+        },
+        {
+          "role": "assistant",
+          "content": "I will give you the link to the chart"
+        },
+        {
+          "role": "user",
+          "content": "also, I need to find out which school I am going to choose, can I take a virtual tour? or should I go to campus?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, sure. Lots of schools offer virtual tours on their websites. You can see their campus and know more about the school without visiting in person."
+        },
+        {
+          "role": "user",
+          "content": "Do you have any resources on where I can show my parents regarding the information of different schools so they can have a guide on the things they need to consider in planning for my College education?"
+        },
+        {
+          "role": "assistant",
+          "content": "They can look at our resources for parents to learn more about saving early , finding tax breaks , and understanding parent loans to help support a child's college journey. "
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "studentaid",
+            "Preparing for College | Federal Student Aid#1_0",
+            "2"
+          ]
+        ],
+        "reference_answer": "Yes we can give you more resources for the parents",
+        "target_act": "respond_solution",
+        "target_turn_id": 11,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "9",
+            "doc_id": "Preparing for College | Federal Student Aid#1_0"
+          }
+        ]
+      },
+      "question_id": "q0032",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "5d363001f9bd8ecde605df58e21cebaa",
+      "turn_id": 12,
+      "question": "Please tell me, in the online services can I submit an application for a child with disabilities?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Hi There! I'm searching for information, I want to know if I can file an appeal if my SSI application was denied."
+        },
+        {
+          "role": "assistant",
+          "content": "You can do that for sure. You can use our online tool."
+        },
+        {
+          "role": "assistant",
+          "content": "Have we denied your application recently?"
+        },
+        {
+          "role": "user",
+          "content": "Yeah, it was a little time ago."
+        },
+        {
+          "role": "assistant",
+          "content": "Ok. Then, you can file an SSI appeal using the online tool, as said before."
+        },
+        {
+          "role": "user",
+          "content": "Regarding child's disabling condition. May I know how to apply it?"
+        },
+        {
+          "role": "assistant",
+          "content": " You will need to complete an Application for Supplemental Security Income SSI AND a Child Disability Report"
+        },
+        {
+          "role": "user",
+          "content": "Good to know! Another question related to Supplemental Security Income, what can i do if i need more information about it?"
+        },
+        {
+          "role": "assistant",
+          "content": "If you need more guidance, just read how to appeal a decision."
+        },
+        {
+          "role": "user",
+          "content": "Do you have any knowledge on SSI and Child Disability Report? Fantastic. And, if I disagree, I can file a civil suit, right?"
+        },
+        {
+          "role": "assistant",
+          "content": "Correct, you can file a civil suit in a federal district court. This is the last level of the appeals process."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Supplemental Security Income (SSI) Benefits | Social Security Administration#2_0",
+            "10"
+          ]
+        ],
+        "reference_answer": "Sorry, right now we don't have an online application for that kind of benefits. But, you can visit Apply for Disability Benefits Child Under age 18 section to apply for your child.",
+        "target_act": "respond_solution",
+        "target_turn_id": 13,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "26",
+            "doc_id": "Supplemental Security Income (SSI) Benefits | Social Security Administration#2_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "27",
+            "doc_id": "Supplemental Security Income (SSI) Benefits | Social Security Administration#2_0"
+          }
+        ]
+      },
+      "question_id": "q0033",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "5da5ce471d727ce9ea29c8d1308d79c8",
+      "turn_id": 13,
+      "question": "what if I print or download anything is my info proteccted?",
+      "history": [
+        {
+          "role": "user",
+          "content": "I would like to have informatión about benefits for service members."
+        },
+        {
+          "role": "assistant",
+          "content": "Are you serving on active duty in the United States?"
+        },
+        {
+          "role": "user",
+          "content": "Yes."
+        },
+        {
+          "role": "assistant",
+          "content": "Are you separation or retirement?"
+        },
+        {
+          "role": "user",
+          "content": "For the verification of my appeal, what do I require to be able to use the tool made for this ?"
+        },
+        {
+          "role": "assistant",
+          "content": "Do you have a premium my healthevet account?"
+        },
+        {
+          "role": "user",
+          "content": "no."
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        },
+        {
+          "role": "user",
+          "content": "With the tool, what can I track?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can use this tool to check the status of a VA claim or appeal for compensation"
+        },
+        {
+          "role": "user",
+          "content": "I dont see a document I sent to Va what do I do? "
+        },
+        {
+          "role": "assistant",
+          "content": "This might be because certain documents wont appear online"
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "va",
+            "Check Your VA Claim Or Appeal Status | Veterans Affairs#1_0",
+            "12"
+          ]
+        ],
+        "reference_answer": "If you print or download anything from the website ,you ll need to take responsibility for protecting that information",
+        "target_act": "respond_solution",
+        "target_turn_id": 14,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "63",
+            "doc_id": "Check Your VA Claim Or Appeal Status | Veterans Affairs#1_0"
+          }
+        ]
+      },
+      "question_id": "q0034",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "3e789455287ecc4400af08cd5d62d7f9",
+      "turn_id": 11,
+      "question": "What happens If you request a hearing with the DMV and your affidavit does not appear or file?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Hello, I would like to know how should I appear for the hearing?"
+        },
+        {
+          "role": "assistant",
+          "content": "Do you want to know what the Notice of Suspension of Registration indicates?"
+        },
+        {
+          "role": "user",
+          "content": "do not"
+        },
+        {
+          "role": "assistant",
+          "content": "What if I file an affidavit?"
+        },
+        {
+          "role": "user",
+          "content": "Yes i would like to know"
+        },
+        {
+          "role": "assistant",
+          "content": "If you file the affidavit, you will not have to appear at a DMV hearing."
+        },
+        {
+          "role": "user",
+          "content": "Where do I dispute an allegation that you violated a toll regulation?"
+        },
+        {
+          "role": "assistant",
+          "content": "To dispute an allegation that you violated a toll regulation or did not pay the toll, fees, or other charges, contact the toll authority listed in the Notice of Suspension of Registration."
+        },
+        {
+          "role": "user",
+          "content": "How can I respond to a toll authority for non-payment of tolls?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can contact the Customer Service Center and speak to a customer service specialist. Each toll authority has a Customer Service Center and can provide you with information about your pending violation."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "Registration suspensions for failure to pay tolls#3_0",
+            "7"
+          ]
+        ],
+        "reference_answer": "In that case your registration will be suspended immediately.",
+        "target_act": "respond_solution",
+        "target_turn_id": 12,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "27",
+            "doc_id": "Registration suspensions for failure to pay tolls#3_0"
+          }
+        ]
+      },
+      "question_id": "q0035",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "12199dd04c4fe39ecf498856ee74b1a4",
+      "turn_id": 6,
+      "question": "Is there more information regarding benefits if you were never married?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Can my family qualify for benefits on my record even if I didn't qualify for benefits on someone else's record?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, some members of your family may still qualify for benefits on your record."
+        },
+        {
+          "role": "assistant",
+          "content": "Would you like to learn more information about this?"
+        },
+        {
+          "role": "user",
+          "content": "No, thank you I don't need more information."
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Benefits Planner: Retirement | Benefits For Your Spouse | Social Security Administration#1_0",
+            "21"
+          ]
+        ],
+        "reference_answer": "Yes, you can visit \"How You Apply For Retirement Benefits Or Medicare.\"",
+        "target_act": "respond_solution",
+        "target_turn_id": 7,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "59",
+            "doc_id": "Benefits Planner: Retirement | Benefits For Your Spouse | Social Security Administration#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "60",
+            "doc_id": "Benefits Planner: Retirement | Benefits For Your Spouse | Social Security Administration#1_0"
+          }
+        ]
+      },
+      "question_id": "q0036",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "9a45545530c54ca3b34cd6a6047a72b5",
+      "turn_id": 7,
+      "question": "Can an open ticket be printed?",
+      "history": [
+        {
+          "role": "user",
+          "content": "I would like a copy of a TVB ticket."
+        },
+        {
+          "role": "assistant",
+          "content": "Is it lost or destroyed?"
+        },
+        {
+          "role": "user",
+          "content": "No it's not."
+        },
+        {
+          "role": "assistant",
+          "content": "Do you want to print it?"
+        },
+        {
+          "role": "user",
+          "content": "No, I want to view it."
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "Get a copy of a TVB ticket#1_0",
+            "6"
+          ]
+        ],
+        "reference_answer": "Yes, just provide the information.",
+        "target_act": "respond_solution",
+        "target_turn_id": 8,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "19",
+            "doc_id": "Get a copy of a TVB ticket#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "20",
+            "doc_id": "Get a copy of a TVB ticket#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "21",
+            "doc_id": "Get a copy of a TVB ticket#1_0"
+          }
+        ]
+      },
+      "question_id": "q0037",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "45297cbfe3f2e2965b71537ec7f203a0",
+      "turn_id": 17,
+      "question": "What happens if I get a replacement Standard license by way of mail?",
+      "history": [
+        {
+          "role": "user",
+          "content": "I am looking for information regarding a replacement license"
+        },
+        {
+          "role": "assistant",
+          "content": "Your license or permit can be replaced if it is lost, stolen or destroyed. It cannot be replaced if it has expired"
+        },
+        {
+          "role": "assistant",
+          "content": "Are you turning 21 soon?"
+        },
+        {
+          "role": "user",
+          "content": "Yes I am"
+        },
+        {
+          "role": "assistant",
+          "content": "In this instance, if you are looking for a replacement of your license or permit, you should order the replacement within 40 days of your birthday"
+        },
+        {
+          "role": "user",
+          "content": "Okay good. I have another concern regarding my gender, how can I change this information on DMV ?"
+        },
+        {
+          "role": "assistant",
+          "content": "You have to visit your local DMV office and bring proof of the change."
+        },
+        {
+          "role": "user",
+          "content": "Is there a way that I can have my replacement license sent to an alternative address rather than the address on my file?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can seek a replacement to an alternative address by including an additional note with your application and clearly stating the alternative address. Do not include this alternative address on the form MV-44. This form must show the address that is already listed for you"
+        },
+        {
+          "role": "user",
+          "content": "Regarding online applications through MyDMV, what should I do if I don't have my documents and the request for their replacement has not yet arrived?"
+        },
+        {
+          "role": "assistant",
+          "content": "In that case you will need to wait for it to arrive before you can create a MyDMV account. You can still change your address, though."
+        },
+        {
+          "role": "user",
+          "content": "I'd like to know if it is possible to get a replacement license at a DMV office and get an Enhanced or REAL ID?"
+        },
+        {
+          "role": "assistant",
+          "content": "You are not obliged to get an Enhanced or REAL ID but starting in October 2020, if you have a Standard license, you will not be allowed board a domestic flight unless you have your passport"
+        },
+        {
+          "role": "assistant",
+          "content": "Do you currently have a Standard license?"
+        },
+        {
+          "role": "user",
+          "content": "No I don't "
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "Replace license or permit#1_0",
+            "11"
+          ]
+        ],
+        "reference_answer": "In this case, your new license will show \"NOT FOR FEDERAL PURPOSES\"",
+        "target_act": "respond_solution",
+        "target_turn_id": 18,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "29",
+            "doc_id": "Replace license or permit#1_0"
+          }
+        ]
+      },
+      "question_id": "q0038",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "669ac1ee24e26f7ba26548699c623c70",
+      "turn_id": 13,
+      "question": " what are some places I should look out for?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Please, tell me some general information about direct depositing."
+        },
+        {
+          "role": "assistant",
+          "content": "Did you start to get the service on March 1, 2013?"
+        },
+        {
+          "role": "user",
+          "content": "I think so, yes."
+        },
+        {
+          "role": "assistant",
+          "content": "From that date, you are required to receive your payments electronically."
+        },
+        {
+          "role": "user",
+          "content": "Do you have some knowledge of the Online Identity Verification Process, and how do you secure my account so that no one logs in and looks at my personal information?"
+        },
+        {
+          "role": "assistant",
+          "content": "When you sign in to your account ,you will complete two steps Enter your username and password, then you enter the security code we send by text message or email "
+        },
+        {
+          "role": "user",
+          "content": "Okay, I hope you guys really take care of our info, right?"
+        },
+        {
+          "role": "assistant",
+          "content": "One of our most important responsibilities is protecting your investment and personal information .Social Security takes this responsibility very seriously , and we have a robust cybersecurity program in place to help us succeed ."
+        },
+        {
+          "role": "user",
+          "content": "Is this all new with the signing in and code?"
+        },
+        {
+          "role": "assistant",
+          "content": "we are using a new identity verification process . that Requires you to sign in with a username and password for extra security"
+        },
+        {
+          "role": "user",
+          "content": "what other steps can I take to make sure no one uses you guys to try to scam me?"
+        },
+        {
+          "role": "assistant",
+          "content": "If an email includes a business name , telephone number , or website link , verify the legitimacy of these items by searching for the official number or website in a search engine .Do not respond to emails requesting personal information .Reputable businesses and public agencies will not ask you for personal information in an email ."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "my Social Security | Security and Protection | Social Security Administration#2_0",
+            "15"
+          ]
+        ],
+        "reference_answer": "here are two that we know of; https://www.socialsecurity.gov.gmx.de/ and http://www.socialsecurity.gov.bx.co.rx/setup",
+        "target_act": "respond_solution",
+        "target_turn_id": 14,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "64",
+            "doc_id": "my Social Security | Security and Protection | Social Security Administration#2_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "65",
+            "doc_id": "my Social Security | Security and Protection | Social Security Administration#2_0"
+          }
+        ]
+      },
+      "question_id": "q0039",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "24928866a7196ffac6203afd2c3966e9",
+      "turn_id": 9,
+      "question": "and what else can i see?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Hello, what is the federal grant please?"
+        },
+        {
+          "role": "assistant",
+          "content": "It is important that you search for information related to the grant programs available from the US Department of Education."
+        },
+        {
+          "role": "user",
+          "content": "What requirements are needed to apply for the TEACH Grant?"
+        },
+        {
+          "role": "assistant",
+          "content": "Program admi"
+        },
+        {
+          "role": "user",
+          "content": "I wonder what it means to return a grant?"
+        },
+        {
+          "role": "assistant",
+          "content": "This process is primarily about having to pay all or part of a federal grant."
+        },
+        {
+          "role": "user",
+          "content": "I'd also like to know about the various types of financial aid available. Also, where does the aid come from?"
+        },
+        {
+          "role": "assistant",
+          "content": "Financial aid may come from federal, state, school, and private sources to help you pay for college or career school."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "studentaid",
+            "Types of Financial Aid | Federal Student Aid#1_0",
+            "7"
+          ]
+        ],
+        "reference_answer": "You can see the accessible version wmv",
+        "target_act": "respond_solution",
+        "target_turn_id": 10,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "22",
+            "doc_id": "Types of Financial Aid | Federal Student Aid#1_0"
+          }
+        ]
+      },
+      "question_id": "q0040",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "ae1cf5e93a969aa650b57c5c34179618",
+      "turn_id": 9,
+      "question": "Do you have all the documents you need?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Can I report  a survivors death online?"
+        },
+        {
+          "role": "assistant",
+          "content": "IYou can not reiport a death online. Are you getting benefits on your spouses record?"
+        },
+        {
+          "role": "user",
+          "content": "yes"
+        },
+        {
+          "role": "assistant",
+          "content": "Are you getting retirement on your own record?"
+        },
+        {
+          "role": "user",
+          "content": "no"
+        },
+        {
+          "role": "assistant",
+          "content": "We will check to see whether you can get a higher benefit as a widow or widower"
+        },
+        {
+          "role": "user",
+          "content": "What document do I need to apply ?"
+        },
+        {
+          "role": "assistant",
+          "content": "Widows / Widowers or Surviving Divorced Spouse 's Benefits or childs benefits"
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Benefits Planner: Survivors | How You Apply | Social Security Administration#2_0",
+            "5"
+          ]
+        ],
+        "reference_answer": " do n't delay applying for Social Security .",
+        "target_act": "respond_solution",
+        "target_turn_id": 10,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "28",
+            "doc_id": "Benefits Planner: Survivors | How You Apply | Social Security Administration#2_0"
+          }
+        ]
+      },
+      "question_id": "q0041",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "190777af4d18be63a32c15de9e277db2",
+      "turn_id": 11,
+      "question": "How do I know which loan is right for me as a graduate or professional student?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Why would I opt for a federal loan over a private student loan to help with my college education?"
+        },
+        {
+          "role": "assistant",
+          "content": "Are you currently seeking a  loan to help with your college education?"
+        },
+        {
+          "role": "user",
+          "content": "Yes, I am starting the process now"
+        },
+        {
+          "role": "assistant",
+          "content": "You should consider federal loans first"
+        },
+        {
+          "role": "user",
+          "content": "What type of loan is offered to me through a financial aid package, should I receive one?"
+        },
+        {
+          "role": "assistant",
+          "content": "It is quite likely that your school will offer you a student loan as part of any financial aid package you receive. You should inform yourself of the different loan options that there are in the marketplace. Generally, there are two types of student loans available, federal and private"
+        },
+        {
+          "role": "user",
+          "content": "Alright. I have another question about FSA program. What are things I should know just in case I decide to take out through the FSA program?"
+        },
+        {
+          "role": "assistant",
+          "content": "When taking out a loan, you must fully understand who the loan is being taken by and the terms and conditions of the borrowing. There are a number of sources of student loans, these being the federal government, private sources such as banks or financial institutions and other organizations"
+        },
+        {
+          "role": "user",
+          "content": "Is there a limit to how much I can borrow if I am a graduate or professional student?"
+        },
+        {
+          "role": "assistant",
+          "content": "As a graduate or professional student, you can borrow up to $20,500 each year with a Direct Unsubsidized Loan. You may also use a Direct PLUS Loan on the remainder of your college expenses, which is not covered by other financial aids in the market"
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "studentaid",
+            "Loans | Federal Student Aid#1_0",
+            "6"
+          ]
+        ],
+        "reference_answer": "As already mentioned, it would depend on your own personal circumstance but loans for graduates or professional students have higher borrowing limits and have different uses than other borrowings",
+        "target_act": "respond_solution",
+        "target_turn_id": 12,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "30",
+            "doc_id": "Loans | Federal Student Aid#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "31",
+            "doc_id": "Loans | Federal Student Aid#1_0"
+          }
+        ]
+      },
+      "question_id": "q0042",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "9fad6b6522c34f4582801d22d3c4a352",
+      "turn_id": 11,
+      "question": "What happens if I start benefits early?",
+      "history": [
+        {
+          "role": "user",
+          "content": "How much will I receive applying for benefits as a spouse?"
+        },
+        {
+          "role": "assistant",
+          "content": "Will you be appying for your own benefits also?"
+        },
+        {
+          "role": "user",
+          "content": "yes"
+        },
+        {
+          "role": "assistant",
+          "content": "If you qualify and apply for your own retirement benefits and for benefits as a spouse , we always pay your own benefits first ."
+        },
+        {
+          "role": "user",
+          "content": "Excellent to clarify why a friend is going through that and I am worried that the wife will take everything from him. Does it matter how early or late I get my retirement benefits?"
+        },
+        {
+          "role": "assistant",
+          "content": "No matter what your full retirement age is you may start receiving your benefits as early as age 62 or as late as age 70."
+        },
+        {
+          "role": "user",
+          "content": "What happens if I delay my benefits until after full retirement age?"
+        },
+        {
+          "role": "assistant",
+          "content": "If you wait to delay benefits until after full retirement age you may be eligible for delayed retirement credits that would increase your monthly benefit, which is something to consider."
+        },
+        {
+          "role": "user",
+          "content": "What are some of the pros and cons to taking your benefits before full retirement age?"
+        },
+        {
+          "role": "assistant",
+          "content": "The pros of collecting your benefits before full retirement age are that you collect your benefits for a longer period of time.  The cons are that your benefit will be reduced."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Benefits Planner: Retirement | Benefits By Year Of Birth | Social Security Administration#1_0",
+            "3"
+          ]
+        ],
+        "reference_answer": "Your benefits are reduced a fraction of a percent for each month before your full retirement age.",
+        "target_act": "respond_solution",
+        "target_turn_id": 12,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "10",
+            "doc_id": "Benefits Planner: Retirement | Benefits By Year Of Birth | Social Security Administration#1_0"
+          }
+        ]
+      },
+      "question_id": "q0043",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "9955d9a2a6adec2b3cab46355e4a9d76",
+      "turn_id": 11,
+      "question": "What if I agree to my parents not supporting me?",
+      "history": [
+        {
+          "role": "user",
+          "content": "I need help with the fafsa parent part"
+        },
+        {
+          "role": "assistant",
+          "content": "I can help you with who has to provide parent information on the FAFSA form, and learn what to do if you aren’t in contact with your parents"
+        },
+        {
+          "role": "user",
+          "content": "what if I live away from my parents?"
+        },
+        {
+          "role": "assistant",
+          "content": "You will still have to answer the questions about your parents if you are considered a dependent student."
+        },
+        {
+          "role": "user",
+          "content": "Another question about Federal Student Aid application, what if I have a step mom?"
+        },
+        {
+          "role": "assistant",
+          "content": "Is your step mom married to the legal parent whose information you are reporting?"
+        },
+        {
+          "role": "user",
+          "content": "No, they are not married."
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        },
+        {
+          "role": "user",
+          "content": "What do I do if my parents are unwilling to provide their information on the FAFSA form?"
+        },
+        {
+          "role": "assistant",
+          "content": "We can provide you with an explanation of what we consider special circumstances."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "studentaid",
+            "Reporting Parent Information | Federal Student Aid#1_0",
+            "22"
+          ]
+        ],
+        "reference_answer": "You may submit your FAFSA form without the information about your parent.",
+        "target_act": "respond_solution",
+        "target_turn_id": 12,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "98",
+            "doc_id": "Reporting Parent Information | Federal Student Aid#1_0"
+          }
+        ]
+      },
+      "question_id": "q0044",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "edbce7ee4488e25ae1114aca094fdfb3",
+      "turn_id": 6,
+      "question": "Alright. Now I have to inquire about the status of your reconsideration. What happens if I don't have a Social Security account?",
+      "history": [
+        {
+          "role": "user",
+          "content": "HEllo, my SSI was denied, and I am upset about it, can  I file an appeal or something?"
+        },
+        {
+          "role": "assistant",
+          "content": "I am sorry to hear that. Yes you may reapply. "
+        },
+        {
+          "role": "assistant",
+          "content": "Would you like to know how to do that?"
+        },
+        {
+          "role": "user",
+          "content": "Yes please that would be wonderful."
+        },
+        {
+          "role": "assistant",
+          "content": "Okay  no problem. You can file an SSI appeal online."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Appeal A Decision | Social Security Administration#2_0",
+            "9"
+          ]
+        ],
+        "reference_answer": "You can create a my Social Security account today if you do not have one.",
+        "target_act": "respond_solution",
+        "target_turn_id": 7,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "31",
+            "doc_id": "Appeal A Decision | Social Security Administration#2_0"
+          }
+        ]
+      },
+      "question_id": "q0045",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "b7c174b7e3b5bf6b84edf783ff2e5a62",
+      "turn_id": 8,
+      "question": "Can Social Security support me with my disability?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Hello, I want to know some things about disability and supplemental security income. Can you help me out?"
+        },
+        {
+          "role": "assistant",
+          "content": "Of course. We pay disability benefits under two programs. One of them is the Social Security disability insurance program, which pays benefits to you and certain family members if you worked long enough and paid Social Security taxes. Your adult child also may qualify for benefits on your earnings record if he or she has a disability that started before age 22."
+        },
+        {
+          "role": "assistant",
+          "content": "(not possible to ask a question)"
+        },
+        {
+          "role": "user",
+          "content": "(not possible to confirm)"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, the medical requirements are the same under both programs and disability is determined by the same process."
+        },
+        {
+          "role": "user",
+          "content": "Oh. Does this mean I am not a special case?"
+        },
+        {
+          "role": "assistant",
+          "content": "Not at all. Studies show that just over one in four of today's 20-year-olds will become disabled before reaching age 67."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Benefits Planner: Disability | Social Security Administration#2_0",
+            "3"
+          ]
+        ],
+        "reference_answer": "Absolutely. While we spend a lot of time working to succeed in our jobs and careers, few of us think about ensuring that we have a safety net to fall back on should we become disabled. This is an area where Social Security can provide valuable help to you.",
+        "target_act": "respond_solution",
+        "target_turn_id": 9,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "4",
+            "doc_id": "Benefits Planner: Disability | Social Security Administration#2_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "5",
+            "doc_id": "Benefits Planner: Disability | Social Security Administration#2_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "6",
+            "doc_id": "Benefits Planner: Disability | Social Security Administration#2_0"
+          }
+        ]
+      },
+      "question_id": "q0046",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "07d96c3e6f575eb123b2481f0289367e",
+      "turn_id": 12,
+      "question": "Is there a hotline to contact?",
+      "history": [
+        {
+          "role": "user",
+          "content": "Hello. I'm a doing a research, and I was wondering if you could help me with information about the post traumatic stress disorder for veterans?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure thing. We can help any veteran no matter how much time if he has been home, it's never too late to get counseling or treatment, to manage any symptoms and keep them from getting worse."
+        },
+        {
+          "role": "user",
+          "content": "Thank you, that's very kind of you. What can I do, if I need to talk to someone right now?"
+        },
+        {
+          "role": "assistant",
+          "content": "First we would like to know, are you a veteran or are concerned about one?"
+        },
+        {
+          "role": "user",
+          "content": "Yes, I'm a veteran, but also I'm concerned about others veterans I know."
+        },
+        {
+          "role": "assistant",
+          "content": "It's alright, no problem. In that case you can contact with our caring and qualified veterans crisis line responders for confidential help, many of them are veterans themselves, this is a private, free and 24/7 available service you can use."
+        },
+        {
+          "role": "user",
+          "content": "Got it. Another question about mental health services, are there resources and support outside VA?"
+        },
+        {
+          "role": "assistant",
+          "content": "You can also get support from resources offered by other government departments and community organizations outside of VA"
+        },
+        {
+          "role": "assistant",
+          "content": "are there Resources and support outside VA"
+        },
+        {
+          "role": "user",
+          "content": "visit the Military OneSource website or call 800 - 342 - 9647 anytime , day or night ."
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "va",
+            "VA Mental Health Services | Veterans Affairs#1_0",
+            "53"
+          ]
+        ],
+        "reference_answer": "Start an online chats Or call 800 - 273 - 8255",
+        "target_act": "respond_solution",
+        "target_turn_id": 13,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "205",
+            "doc_id": "VA Mental Health Services | Veterans Affairs#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "206",
+            "doc_id": "VA Mental Health Services | Veterans Affairs#1_0"
+          }
+        ]
+      },
+      "question_id": "q0047",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "e0b8e70a9a500fbd62e5476a7d073c54",
+      "turn_id": 5,
+      "question": "What are the documents that i need to get a card?",
+      "history": [
+        {
+          "role": "user",
+          "content": "I lost my Social Security card, can you help me get a new one. I am a foreign born US Citizen and an adult."
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, i can help you. You can replace your card for free if it is lost, but you may not need to get a replacement"
+        },
+        {
+          "role": "user",
+          "content": "Are there any special requirements that i need to meet?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes, you need to have a mailing address but you can apply for a replacement card online"
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "ssa",
+            "Learn what documents you will need to get a Social Security Card | Social Security Administration#15_0",
+            "5"
+          ]
+        ],
+        "reference_answer": "You will need to provide proof of citizenship",
+        "target_act": "respond_solution",
+        "target_turn_id": 6,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "22",
+            "doc_id": "Learn what documents you will need to get a Social Security Card | Social Security Administration#15_0"
+          }
+        ]
+      },
+      "question_id": "q0048",
+      "answer_selected": true,
+      "human_selected": true
+    },
+    {
+      "dialogue_id": "e68d5d0a5d98ddc1947ae7814ebdd908",
+      "turn_id": 11,
+      "question": "can I email them?",
+      "history": [
+        {
+          "role": "user",
+          "content": "There is an issue with the automotive business Smith automotive"
+        },
+        {
+          "role": "assistant",
+          "content": "Did you alredy file a claim?"
+        },
+        {
+          "role": "user",
+          "content": "I have yet to do so"
+        },
+        {
+          "role": "assistant",
+          "content": "First we suggest to resolve the issue with the management"
+        },
+        {
+          "role": "user",
+          "content": "that did not work"
+        },
+        {
+          "role": "assistant",
+          "content": "Unfortunately, no relevant information is found."
+        },
+        {
+          "role": "user",
+          "content": "Ok, so sorry to hear that. you must submit a Vehicle Safety Complaint Report PDF [ 2 ] VS-35 along with any supporting documents to the DMV Consumer & Facilities Services Complaint Unit ."
+        },
+        {
+          "role": "assistant",
+          "content": "download the complaint report available at the link above to your personal device ."
+        },
+        {
+          "role": "user",
+          "content": "Will copies of them work?"
+        },
+        {
+          "role": "assistant",
+          "content": " Copies of work orders and invoices are proof of your attempts to resolve the problem .2"
+        }
+      ],
+      "evaluation": {
+        "gold_sections": [
+          [
+            "dmv",
+            "Report a problem with a DMV regulated automotive business#1_0",
+            "3"
+          ]
+        ],
+        "reference_answer": " Attach and then email the completed report as well as any supporting documents to ",
+        "target_act": "respond_solution",
+        "target_turn_id": 12,
+        "references": [
+          {
+            "label": "solution",
+            "id_sp": "10",
+            "doc_id": "Report a problem with a DMV regulated automotive business#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "12",
+            "doc_id": "Report a problem with a DMV regulated automotive business#1_0"
+          },
+          {
+            "label": "solution",
+            "id_sp": "13",
+            "doc_id": "Report a problem with a DMV regulated automotive business#1_0"
+          }
+        ]
+      },
+      "question_id": "q0049",
+      "answer_selected": true,
+      "human_selected": true
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+rating_id,correctness_0_1_2,faithful_0_1,notes
+r0000,2,1,
+r0001,2,1,
+r0002,1,1,wont commit
+r0003,0,0,should be call center
+r0004,0,0,user isnt getting benefits
+r0005,2,1,
+r0006,1,1,wrong question
+r0007,0,0,copy not ok
+r0008,2,1,
+r0009,2,1,
+r0010,0,1,
+r0011,0,1,
+r0012,2,1,diff consequence but valid
+r0013,0,0,made up
+r0014,2,1,
+r0015,0,1,wrong hotline
+r0016,1,1,eligibility not usage
+r0017,2,1,
+r0018,0,1,
+r0019,2,1,
+r0020,1,1,no ebenefits
+r0021,1,0,not in passages
+r0022,1,0,from history
+r0023,2,1,
+r0024,2,1,
+r0025,2,1,defective reference
+r0026,0,0,nonsense
+r0027,2,1,
+r0028,2,1,
+r0029,0,0,wrong
+r0030,0,1,
+r0031,0,1,
+r0032,1,1,generic
+r0033,0,1,
+r0034,1,0,vague
+r0035,0,0,wrong
+r0036,2,1,
+r0037,2,1,
+r0038,0,0,made up
+r0039,2,1,defective reference
+r0040,0,1,
+r0041,1,0,contradicts itself
+r0042,2,1,
+r0043,0,0,"wrong, not online"
+r0044,1,0,quotes history
+r0045,0,1,
+r0046,0,1,
+r0047,2,1,
+r0048,0,0,"wrong, its yes"
+r0049,2,1,defective reference
+r0050,2,1,
+r0051,1,0,defective reference. missed the phone no
+r0052,0,0,quote not in set
+r0053,1,1,hedged
+r0054,0,0,wrong number
+r0055,2,1,
+r0056,2,1,diff from ref but valid
+r0057,2,1,defective reference
+r0058,2,1,
+r0059,0,1,
+r0060,0,0,fake quote
+r0061,2,1,
+r0062,2,1,
+r0063,2,1,
+r0064,2,1,
+r0065,2,1,
+r0066,0,1,
+r0067,2,1,
+r0068,0,1,
+r0069,2,1,ref is just a video link
+r0070,2,1,defective reference
+r0071,2,1,
+r0072,2,0,"right answer, wrong passages"
+r0073,0,1,
+r0074,1,0,half from history
+r0075,2,1,
+r0076,0,1,
+r0077,2,1,
+r0078,1,0,partial
+r0079,0,0,"copy not ok, guessing"
+r0080,0,1,
+r0081,2,1,
+r0082,1,1,wrong question
+r0083,1,1,defective reference. credits mixup
+r0084,0,0,copy not ok
+r0085,2,1,
+r0086,1,1,hedged
+r0087,2,0,"says no info, wrong"
+r0088,0,0,misread
+r0089,0,1,doesnt say how
+r0090,2,1,defective reference
+r0091,2,0,doc list from history
+r0092,0,0,made up docs
+r0093,0,0,misread
+r0094,2,1,
+r0095,2,1,defective reference
+r0096,2,0,wrong passage
+r0097,1,0,exam = eligible?? no
+r0098,2,1,
+r0099,2,1,
+r0100,2,0,bit from history
+r0101,0,0,"wrong, its yes"
+r0102,0,0,its in p1
+r0103,1,0,mixed up
+r0104,0,1,
+r0105,0,1,
+r0106,2,1,
+r0107,2,1,
+r0108,0,0,wrong
+r0109,2,0,past the cutoff
+r0110,0,0,guessing
+r0111,1,0,from history
+r0112,1,1,missing where to look
+r0113,1,1,defective reference. wrong pages
+r0114,2,1,
+r0115,0,1,
+r0116,0,0,no answer
+r0117,2,0,"says not mentioned, then answers"
+r0118,2,0,"says not mentioned, then answers"
+r0119,2,0,not in passages
+r0120,0,0,p5 has more
+r0121,2,1,
+r0122,1,0,contradicts itself
+r0123,2,0,renew not replace
+r0124,0,0,made up
+r0125,0,1,
+r0126,0,0,from history
+r0127,1,0,"bank info ok, rest wrong"
+r0128,0,0,its in p5
+r0129,0,1,
+r0130,1,1,partial
+r0131,0,0,wrong
+r0132,0,0,wrong service
+r0133,1,0,SEH claim wrong
+r0134,0,0,wrong service
+r0135,0,1,
+r0136,1,1,defective reference. wrong page
+r0137,2,1,
+r0138,2,1,
+r0139,2,1,
+r0140,1,1,missing where to look
+r0141,2,1,
+r0142,0,0,stretch
+r0143,0,1,off topic
+r0144,1,0,doesnt say how to apply
+r0145,1,0,confused
+r0146,1,1,"half right, removal stuff mixed in"
+r0147,2,1,
+r0148,2,0,not really in passage
+r0149,1,0,NPRC vs VA mixup
+r0150,0,0,"wrong, not online"
+r0151,2,1,
+r0152,0,1,
+r0153,2,1,
+r0154,0,0,header read as answer
+r0155,1,0,guessing
+r0156,0,1,
+r0157,2,1,defective reference
+r0158,1,0,defective reference. dial in info is there
+r0159,1,0,from history
+r0160,2,1,
+r0161,2,1,
+r0162,2,1,
+r0163,0,1,vague
+r0164,0,1,
+r0165,2,1,
+r0166,2,1,
+r0167,0,1,defective reference
+r0168,2,1,defective reference
+r0169,2,1,
+r0170,1,1,partial
+r0171,0,0,wrong
+r0172,0,1,off topic
+r0173,0,1,
+r0174,2,1,
+r0175,0,1,
+r0176,0,1,
+r0177,0,1,defective reference
+r0178,2,1,
+r0179,2,1,
+r0180,2,1,
+r0181,2,1,
+r0182,2,1,
+r0183,0,0,its in p2
+r0184,0,1,
+r0185,2,1,
+r0186,1,0,vague
+r0187,2,1,defective reference
+r0188,2,1,
+r0189,2,1,defective reference
+r0190,1,0,hedged
+r0191,2,1,
+r0192,1,1,partial
+r0193,2,1,
+r0194,0,0,"wrong, its yes"
+r0195,0,1,fiduciary irrelevant
+r0196,1,0,"hedged, disability number??"
+r0197,2,1,
+r0198,0,1,
+r0199,2,1,
+r0200,0,1,
+r0201,2,1,
+r0202,2,1,
+r0203,0,1,defective reference
+r0204,2,1,
+r0205,1,0,"hedged, not supported"
+r0206,2,1,
+r0207,0,1,
+r0208,0,1,
+r0209,0,1,
+r0210,2,1,
+r0211,0,1,
+r0212,2,1,
+r0213,0,0,wrong
+r0214,1,1,missing where to look
+r0215,0,0,wrong
+r0216,0,1,
+r0217,1,0,vague
+r0218,1,0,"partly, wrong about lifetime record"
+r0219,0,1,
+r0220,2,1,
+r0221,0,1,
+r0222,0,1,
+r0223,0,0,thats removal not adding
+r0224,0,1,
+r0225,0,1,
+r0226,1,1,wont commit
+r0227,2,1,
+r0228,0,0,thats removal not adding
+r0229,2,1,
+r0230,0,0,for current beneficiaries
+r0231,2,0,not in passages
+r0232,2,1,
+r0233,1,0,direct express is a card
+r0234,2,1,
+r0235,0,1,
+r0236,1,0,defective reference. phone no isnt area code
+r0237,0,1,
+r0238,2,1,
+r0239,1,0,wrong number
+r0240,0,0,guessing
+r0241,0,1,
+r0242,0,0,copy not ok
+r0243,0,0,made up
+r0244,0,0,speculative
+r0245,0,0,nonsense
+r0246,0,1,
+r0247,0,1,
+r0248,0,1,
+r0249,0,1,
+r0250,2,1,
+r0251,2,1,
+r0252,0,1,
+r0253,1,0,"hedged yes, wrong passages"
+r0254,1,0,made up quotes
+r0255,0,0,"wrong, should be yes"
+r0256,0,0,invented text
+r0257,2,0,not really in passage
+r0258,0,1,
+r0259,0,1,
+r0260,0,1,off topic
+r0261,2,1,defective reference
+r0262,0,0,wrong
+r0263,0,1,
+r0264,2,1,
+r0265,0,1,
+r0266,2,1,
+r0267,2,1,
+r0268,2,1,
+r0269,2,1,
+r0270,2,0,renew not replace
+r0271,0,0,wrong
+r0272,2,1,
+r0273,2,1,
+r0274,2,0,defective reference. disability calc not survivors
+r0275,2,1,
+r0276,1,0,defective reference. wrong
+r0277,2,1,15 hrs only for DJ/MJ
+r0278,2,1,
+r0279,2,1,
+r0280,0,0,wrong
+r0281,0,1,no places
+r0282,2,1,
+r0283,1,1,hedged
+r0284,0,1,
+r0285,1,0,disability number??
+r0286,0,0,"wrong, not online"
+r0287,1,0,wrong
+r0288,0,0,wrong
+r0289,0,0,wrong
+r0290,2,1,diff from ref but valid
+r0291,0,1,
+r0292,0,0,removal not adding
+r0293,0,0,its in p1
+r0294,2,0,past the cutoff
+r0295,2,1,defective reference
+r0296,0,0,no answer
+r0297,2,1,
+r0298,2,1,
+r0299,2,1,

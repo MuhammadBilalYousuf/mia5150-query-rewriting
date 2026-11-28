@@ -1,0 +1,58 @@
+{
+  "n_outputs": 300,
+  "correctness_weighted_kappa": 0.8248818811119657,
+  "faithfulness_kappa": 0.6743964421855146,
+  "aggregation": "mean of the two independent ratings, before any adjudication",
+  "conditions": {
+    "history_with_history": {
+      "correctness_mean": 0.83,
+      "faithfulness_rate": 0.66
+    },
+    "history_without_history": {
+      "correctness_mean": 0.97,
+      "faithfulness_rate": 0.82
+    },
+    "latest_with_history": {
+      "correctness_mean": 0.94,
+      "faithfulness_rate": 0.6
+    },
+    "latest_without_history": {
+      "correctness_mean": 1.1,
+      "faithfulness_rate": 0.82
+    },
+    "rewrite_with_history": {
+      "correctness_mean": 0.9,
+      "faithfulness_rate": 0.62
+    },
+    "rewrite_without_history": {
+      "correctness_mean": 0.99,
+      "faithfulness_rate": 0.75
+    }
+  },
+  "paired_correctness": {
+    "rewrite_minus_latest_without_history": {
+      "mean": -0.11,
+      "ci95": [
+        -0.35,
+        0.12
+      ],
+      "n_dialogues": 50
+    },
+    "rewrite_minus_latest_with_history": {
+      "mean": -0.04,
+      "ci95": [
+        -0.26,
+        0.17
+      ],
+      "n_dialogues": 50
+    },
+    "gain_without_minus_gain_with": {
+      "mean": -0.07,
+      "ci95": [
+        -0.23,
+        0.1
+      ],
+      "n_dialogues": 50
+    }
+  }
+}
