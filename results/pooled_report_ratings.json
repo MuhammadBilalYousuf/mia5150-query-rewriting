@@ -1,0 +1,1386 @@
+{
+  "description": "Per-output means [correctness, faithfulness] and aggregated reviewer contingency counts. No rating IDs, identifiable reviewer rows, or notes.",
+  "agreement_counts": {
+    "correctness": [
+      [
+        112,
+        10,
+        0
+      ],
+      [
+        10,
+        39,
+        5
+      ],
+      [
+        12,
+        12,
+        100
+      ]
+    ],
+    "faithfulness": [
+      [
+        66,
+        41
+      ],
+      [
+        0,
+        193
+      ]
+    ]
+  },
+  "bootstrap_question_order": [
+    "q0034",
+    "q0026",
+    "q0031",
+    "q0007",
+    "q0027",
+    "q0038",
+    "q0002",
+    "q0014",
+    "q0036",
+    "q0020",
+    "q0011",
+    "q0012",
+    "q0048",
+    "q0010",
+    "q0047",
+    "q0018",
+    "q0043",
+    "q0004",
+    "q0001",
+    "q0037",
+    "q0030",
+    "q0049",
+    "q0022",
+    "q0021",
+    "q0042",
+    "q0044",
+    "q0029",
+    "q0015",
+    "q0032",
+    "q0028",
+    "q0033",
+    "q0023",
+    "q0005",
+    "q0040",
+    "q0009",
+    "q0016",
+    "q0006",
+    "q0045",
+    "q0000",
+    "q0039",
+    "q0003",
+    "q0019",
+    "q0024",
+    "q0035",
+    "q0008",
+    "q0041",
+    "q0046",
+    "q0017",
+    "q0025",
+    "q0013"
+  ],
+  "by_question": {
+    "q0000": {
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ],
+      "latest_without_history": [
+        2.0,
+        1.0
+      ],
+      "history_with_history": [
+        2.0,
+        0.0
+      ],
+      "rewrite_with_history": [
+        2.0,
+        1.0
+      ],
+      "history_without_history": [
+        1.0,
+        0.0
+      ],
+      "latest_with_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0001": {
+      "rewrite_with_history": [
+        1.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        1.0,
+        0.5
+      ],
+      "latest_without_history": [
+        1.0,
+        0.5
+      ],
+      "latest_with_history": [
+        1.0,
+        0.0
+      ],
+      "history_without_history": [
+        0.5,
+        0.0
+      ],
+      "history_with_history": [
+        0.0,
+        1.0
+      ]
+    },
+    "q0002": {
+      "latest_without_history": [
+        0.0,
+        0.0
+      ],
+      "latest_with_history": [
+        0.0,
+        0.0
+      ],
+      "rewrite_without_history": [
+        0.5,
+        0.5
+      ],
+      "history_with_history": [
+        0.0,
+        1.0
+      ],
+      "history_without_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        0.0,
+        0.0
+      ]
+    },
+    "q0003": {
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ],
+      "latest_without_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        2.0,
+        1.0
+      ],
+      "latest_with_history": [
+        2.0,
+        1.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ],
+      "history_with_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0004": {
+      "latest_with_history": [
+        2.0,
+        1.0
+      ],
+      "history_with_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        2.0,
+        1.0
+      ],
+      "history_without_history": [
+        0.0,
+        1.0
+      ],
+      "latest_without_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0005": {
+      "history_without_history": [
+        0.5,
+        0.5
+      ],
+      "latest_without_history": [
+        1.0,
+        1.0
+      ],
+      "latest_with_history": [
+        1.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        0.5,
+        0.5
+      ],
+      "rewrite_with_history": [
+        1.0,
+        1.0
+      ],
+      "history_with_history": [
+        0.5,
+        0.5
+      ]
+    },
+    "q0006": {
+      "latest_with_history": [
+        0.0,
+        0.0
+      ],
+      "latest_without_history": [
+        0.0,
+        0.5
+      ],
+      "rewrite_with_history": [
+        0.0,
+        0.0
+      ],
+      "rewrite_without_history": [
+        1.5,
+        0.0
+      ],
+      "history_with_history": [
+        0.0,
+        0.0
+      ],
+      "history_without_history": [
+        0.0,
+        1.0
+      ]
+    },
+    "q0007": {
+      "history_without_history": [
+        0.0,
+        0.5
+      ],
+      "latest_without_history": [
+        1.0,
+        0.5
+      ],
+      "latest_with_history": [
+        0.5,
+        0.0
+      ],
+      "history_with_history": [
+        1.0,
+        0.0
+      ],
+      "rewrite_with_history": [
+        0.0,
+        0.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        0.5
+      ]
+    },
+    "q0008": {
+      "rewrite_without_history": [
+        0.0,
+        1.0
+      ],
+      "latest_with_history": [
+        2.0,
+        0.5
+      ],
+      "history_with_history": [
+        1.0,
+        0.0
+      ],
+      "latest_without_history": [
+        1.5,
+        0.0
+      ],
+      "rewrite_with_history": [
+        1.0,
+        0.0
+      ],
+      "history_without_history": [
+        0.0,
+        1.0
+      ]
+    },
+    "q0009": {
+      "latest_without_history": [
+        1.0,
+        1.0
+      ],
+      "latest_with_history": [
+        1.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        1.0,
+        0.5
+      ],
+      "history_with_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        1.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0010": {
+      "history_with_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        0.0,
+        1.0
+      ],
+      "latest_with_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        1.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ],
+      "latest_without_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0011": {
+      "history_with_history": [
+        0.0,
+        1.0
+      ],
+      "latest_with_history": [
+        0.0,
+        1.0
+      ],
+      "history_without_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        0.0,
+        1.0
+      ],
+      "latest_without_history": [
+        0.0,
+        1.0
+      ]
+    },
+    "q0012": {
+      "rewrite_with_history": [
+        1.5,
+        1.0
+      ],
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ],
+      "latest_without_history": [
+        2.0,
+        0.5
+      ],
+      "history_without_history": [
+        0.0,
+        1.0
+      ],
+      "history_with_history": [
+        0.0,
+        0.0
+      ],
+      "latest_with_history": [
+        2.0,
+        0.5
+      ]
+    },
+    "q0013": {
+      "latest_with_history": [
+        2.0,
+        1.0
+      ],
+      "history_with_history": [
+        0.0,
+        1.0
+      ],
+      "latest_without_history": [
+        2.0,
+        1.0
+      ],
+      "history_without_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        1.0
+      ]
+    },
+    "q0014": {
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ],
+      "history_with_history": [
+        2.0,
+        1.0
+      ],
+      "latest_with_history": [
+        2.0,
+        1.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        2.0,
+        1.0
+      ],
+      "latest_without_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0015": {
+      "latest_with_history": [
+        1.5,
+        1.0
+      ],
+      "rewrite_with_history": [
+        2.0,
+        1.0
+      ],
+      "history_without_history": [
+        1.0,
+        1.0
+      ],
+      "history_with_history": [
+        1.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ],
+      "latest_without_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0016": {
+      "history_without_history": [
+        1.5,
+        1.0
+      ],
+      "latest_with_history": [
+        1.5,
+        0.0
+      ],
+      "rewrite_with_history": [
+        1.5,
+        0.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        1.0
+      ],
+      "latest_without_history": [
+        0.0,
+        0.5
+      ],
+      "history_with_history": [
+        1.5,
+        1.0
+      ]
+    },
+    "q0017": {
+      "rewrite_without_history": [
+        2.0,
+        0.5
+      ],
+      "latest_without_history": [
+        2.0,
+        0.5
+      ],
+      "rewrite_with_history": [
+        0.0,
+        0.5
+      ],
+      "history_with_history": [
+        0.0,
+        0.0
+      ],
+      "history_without_history": [
+        0.0,
+        0.5
+      ],
+      "latest_with_history": [
+        0.0,
+        0.5
+      ]
+    },
+    "q0018": {
+      "history_without_history": [
+        1.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        2.0,
+        1.0
+      ],
+      "latest_with_history": [
+        2.0,
+        1.0
+      ],
+      "history_with_history": [
+        1.5,
+        1.0
+      ],
+      "latest_without_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0019": {
+      "latest_with_history": [
+        1.0,
+        0.0
+      ],
+      "history_with_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        0.0,
+        1.0
+      ],
+      "history_without_history": [
+        0.0,
+        1.0
+      ],
+      "latest_without_history": [
+        1.0,
+        1.0
+      ]
+    },
+    "q0020": {
+      "rewrite_without_history": [
+        0.0,
+        1.0
+      ],
+      "latest_without_history": [
+        0.0,
+        1.0
+      ],
+      "history_without_history": [
+        0.0,
+        1.0
+      ],
+      "history_with_history": [
+        0.5,
+        1.0
+      ],
+      "rewrite_with_history": [
+        0.0,
+        1.0
+      ],
+      "latest_with_history": [
+        0.0,
+        1.0
+      ]
+    },
+    "q0021": {
+      "history_without_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        0.0
+      ],
+      "rewrite_with_history": [
+        0.0,
+        0.0
+      ],
+      "latest_with_history": [
+        1.0,
+        0.5
+      ],
+      "history_with_history": [
+        0.0,
+        1.0
+      ],
+      "latest_without_history": [
+        1.5,
+        0.5
+      ]
+    },
+    "q0022": {
+      "history_with_history": [
+        0.0,
+        0.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        1.0
+      ],
+      "latest_without_history": [
+        0.0,
+        1.0
+      ],
+      "history_without_history": [
+        0.0,
+        1.0
+      ],
+      "latest_with_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        0.0,
+        1.0
+      ]
+    },
+    "q0023": {
+      "latest_without_history": [
+        0.0,
+        1.0
+      ],
+      "history_with_history": [
+        0.0,
+        0.5
+      ],
+      "rewrite_without_history": [
+        0.0,
+        1.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        0.5,
+        0.0
+      ],
+      "latest_with_history": [
+        0.0,
+        1.0
+      ]
+    },
+    "q0024": {
+      "history_with_history": [
+        0.5,
+        1.0
+      ],
+      "latest_with_history": [
+        1.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        1.5,
+        1.0
+      ],
+      "rewrite_with_history": [
+        1.0,
+        1.0
+      ],
+      "latest_without_history": [
+        2.0,
+        0.5
+      ],
+      "history_without_history": [
+        0.5,
+        0.5
+      ]
+    },
+    "q0025": {
+      "rewrite_without_history": [
+        1.0,
+        1.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ],
+      "latest_without_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        0.5,
+        0.0
+      ],
+      "history_with_history": [
+        0.5,
+        0.0
+      ],
+      "latest_with_history": [
+        0.0,
+        0.0
+      ]
+    },
+    "q0026": {
+      "history_without_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        0.0,
+        0.0
+      ],
+      "latest_without_history": [
+        2.0,
+        1.0
+      ],
+      "history_with_history": [
+        0.0,
+        0.0
+      ],
+      "latest_with_history": [
+        0.0,
+        0.0
+      ],
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0027": {
+      "history_with_history": [
+        0.0,
+        0.5
+      ],
+      "latest_with_history": [
+        1.0,
+        0.0
+      ],
+      "rewrite_with_history": [
+        0.0,
+        0.0
+      ],
+      "history_without_history": [
+        0.0,
+        0.5
+      ],
+      "rewrite_without_history": [
+        1.0,
+        0.5
+      ],
+      "latest_without_history": [
+        1.5,
+        1.0
+      ]
+    },
+    "q0028": {
+      "history_with_history": [
+        2.0,
+        1.0
+      ],
+      "latest_with_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        1.0
+      ],
+      "latest_without_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        0.0,
+        0.5
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0029": {
+      "latest_without_history": [
+        2.0,
+        1.0
+      ],
+      "history_with_history": [
+        1.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        1.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ],
+      "latest_with_history": [
+        1.0,
+        1.0
+      ]
+    },
+    "q0030": {
+      "rewrite_without_history": [
+        1.0,
+        1.0
+      ],
+      "latest_without_history": [
+        1.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        0.0,
+        1.0
+      ],
+      "latest_with_history": [
+        0.0,
+        1.0
+      ],
+      "history_with_history": [
+        0.0,
+        1.0
+      ],
+      "history_without_history": [
+        1.0,
+        1.0
+      ]
+    },
+    "q0031": {
+      "rewrite_with_history": [
+        1.5,
+        1.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ],
+      "history_with_history": [
+        0.5,
+        0.5
+      ],
+      "latest_without_history": [
+        2.0,
+        0.0
+      ],
+      "latest_with_history": [
+        0.5,
+        1.0
+      ],
+      "rewrite_without_history": [
+        2.0,
+        0.0
+      ]
+    },
+    "q0032": {
+      "rewrite_without_history": [
+        1.0,
+        0.5
+      ],
+      "latest_without_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        2.0,
+        1.0
+      ],
+      "history_without_history": [
+        0.5,
+        0.5
+      ],
+      "history_with_history": [
+        2.0,
+        1.0
+      ],
+      "latest_with_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0033": {
+      "rewrite_without_history": [
+        0.5,
+        0.0
+      ],
+      "rewrite_with_history": [
+        1.0,
+        0.0
+      ],
+      "latest_with_history": [
+        0.5,
+        0.0
+      ],
+      "history_with_history": [
+        0.0,
+        0.0
+      ],
+      "history_without_history": [
+        0.0,
+        0.0
+      ],
+      "latest_without_history": [
+        0.5,
+        0.0
+      ]
+    },
+    "q0034": {
+      "latest_without_history": [
+        2.0,
+        1.0
+      ],
+      "history_with_history": [
+        0.0,
+        0.0
+      ],
+      "latest_with_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        2.0,
+        1.0
+      ],
+      "history_without_history": [
+        0.0,
+        0.5
+      ]
+    },
+    "q0035": {
+      "latest_without_history": [
+        2.0,
+        1.0
+      ],
+      "history_with_history": [
+        0.0,
+        0.0
+      ],
+      "history_without_history": [
+        0.0,
+        0.0
+      ],
+      "rewrite_with_history": [
+        2.0,
+        1.0
+      ],
+      "latest_with_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0036": {
+      "latest_without_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        2.0,
+        1.0
+      ],
+      "latest_with_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ],
+      "history_with_history": [
+        2.0,
+        1.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0037": {
+      "history_with_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ],
+      "latest_with_history": [
+        2.0,
+        1.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ],
+      "latest_without_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0038": {
+      "rewrite_with_history": [
+        1.0,
+        1.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ],
+      "latest_with_history": [
+        1.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        2.0,
+        0.5
+      ],
+      "history_with_history": [
+        1.0,
+        1.0
+      ],
+      "latest_without_history": [
+        2.0,
+        0.5
+      ]
+    },
+    "q0039": {
+      "rewrite_with_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        1.0
+      ],
+      "latest_without_history": [
+        0.0,
+        1.0
+      ],
+      "history_without_history": [
+        1.0,
+        1.0
+      ],
+      "latest_with_history": [
+        0.0,
+        1.0
+      ],
+      "history_with_history": [
+        0.5,
+        1.0
+      ]
+    },
+    "q0040": {
+      "latest_with_history": [
+        0.0,
+        0.0
+      ],
+      "rewrite_without_history": [
+        1.0,
+        1.0
+      ],
+      "history_without_history": [
+        1.0,
+        1.0
+      ],
+      "history_with_history": [
+        1.0,
+        1.0
+      ],
+      "latest_without_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        1.0,
+        1.0
+      ]
+    },
+    "q0041": {
+      "latest_with_history": [
+        2.0,
+        0.5
+      ],
+      "history_with_history": [
+        0.0,
+        0.0
+      ],
+      "history_without_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        0.0
+      ],
+      "rewrite_with_history": [
+        0.0,
+        0.5
+      ],
+      "latest_without_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0042": {
+      "rewrite_without_history": [
+        1.0,
+        1.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        1.0,
+        0.0
+      ],
+      "latest_without_history": [
+        0.0,
+        0.5
+      ],
+      "latest_with_history": [
+        1.0,
+        0.0
+      ],
+      "history_with_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0043": {
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ],
+      "latest_without_history": [
+        0.0,
+        1.0
+      ],
+      "history_with_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        2.0,
+        1.0
+      ],
+      "latest_with_history": [
+        0.0,
+        0.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ]
+    },
+    "q0044": {
+      "rewrite_with_history": [
+        0.0,
+        0.0
+      ],
+      "history_with_history": [
+        1.5,
+        1.0
+      ],
+      "history_without_history": [
+        1.5,
+        1.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        1.0
+      ],
+      "latest_without_history": [
+        0.0,
+        1.0
+      ],
+      "latest_with_history": [
+        0.0,
+        0.0
+      ]
+    },
+    "q0045": {
+      "latest_without_history": [
+        2.0,
+        1.0
+      ],
+      "history_without_history": [
+        2.0,
+        0.5
+      ],
+      "history_with_history": [
+        1.0,
+        0.0
+      ],
+      "rewrite_without_history": [
+        1.0,
+        0.5
+      ],
+      "rewrite_with_history": [
+        1.0,
+        0.0
+      ],
+      "latest_with_history": [
+        0.0,
+        0.5
+      ]
+    },
+    "q0046": {
+      "rewrite_with_history": [
+        2.0,
+        0.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ],
+      "latest_with_history": [
+        1.5,
+        0.0
+      ],
+      "latest_without_history": [
+        0.0,
+        1.0
+      ],
+      "history_with_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        0.0
+      ]
+    },
+    "q0047": {
+      "latest_without_history": [
+        0.0,
+        1.0
+      ],
+      "rewrite_with_history": [
+        0.5,
+        0.0
+      ],
+      "latest_with_history": [
+        0.0,
+        0.0
+      ],
+      "history_without_history": [
+        1.5,
+        1.0
+      ],
+      "rewrite_without_history": [
+        0.0,
+        0.0
+      ],
+      "history_with_history": [
+        1.0,
+        0.0
+      ]
+    },
+    "q0048": {
+      "rewrite_with_history": [
+        0.0,
+        0.0
+      ],
+      "rewrite_without_history": [
+        1.0,
+        0.0
+      ],
+      "history_without_history": [
+        0.0,
+        0.0
+      ],
+      "latest_without_history": [
+        0.0,
+        1.0
+      ],
+      "latest_with_history": [
+        1.0,
+        0.0
+      ],
+      "history_with_history": [
+        0.0,
+        1.0
+      ]
+    },
+    "q0049": {
+      "rewrite_with_history": [
+        2.0,
+        1.0
+      ],
+      "rewrite_without_history": [
+        2.0,
+        1.0
+      ],
+      "latest_with_history": [
+        0.0,
+        1.0
+      ],
+      "history_without_history": [
+        2.0,
+        1.0
+      ],
+      "latest_without_history": [
+        0.0,
+        1.0
+      ],
+      "history_with_history": [
+        2.0,
+        1.0
+      ]
+    }
+  }
+}
